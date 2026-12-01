@@ -1,8 +1,8 @@
 {
   "fuente": "BROU",
   "url": "https://beneficios.brou.com.uy/beneficios",
-  "fecha": "2026-11-27",
-  "total": 91,
+  "fecha": "2026-12-01",
+  "total": 87,
   "beneficios": [
     {
       "nombre": "Banco Hipotecario del Uruguay",
@@ -120,18 +120,6 @@
         "Platinum",
         "Black"
       ],
-      "cobranding": "Recompensa"
-    },
-    {
-      "nombre": "Cabify",
-      "pctMax": 30,
-      "url": "https://beneficios.brou.com.uy/ensenanza/cabify",
-      "tarjetas": "Con el código \"BROUNOV30\" obtenés 4 viajes hasta el 30 de Noviembre con un 30% de descuento en la zona de Montevideo y Maldonado, abonando con tarjetas de crédito y débito VISA, BROU Recompensa Master",
-      "vigencia": "Vigencia: 30/11/2026",
-      "desc": "Aprovechá el siguiente beneficio con Cabify",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
       "cobranding": "Recompensa"
     },
     {
@@ -422,18 +410,6 @@
       "cobranding": "Recompensa"
     },
     {
-      "nombre": "Novatex",
-      "pctMax": 20,
-      "url": "https://beneficios.brou.com.uy/ensenanza/novatex",
-      "tarjetas": "20% de descuento con tarjetas de Crédito VISA y BROU Recompensa Mastercard.",
-      "vigencia": "Vigencia: 30/11/2026",
-      "desc": "En Novatex aprovechá estos beneficios con los siguientes medios de pago de Tu Banco:",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
-      "cobranding": "Recompensa"
-    },
-    {
       "nombre": "Beneficios en Cifer",
       "pctMax": 20,
       "url": "https://beneficios.brou.com.uy/hogar/beneficios-en-cifer",
@@ -548,18 +524,6 @@
       "cobranding": "Recompensa"
     },
     {
-      "nombre": "AGUERREBERE",
-      "pctMax": 20,
-      "url": "https://beneficios.brou.com.uy/ensenanza/beneficios-aguerrebere",
-      "tarjetas": "20% de descuento con tarjetas de Crédito VISA y BROU Recompensa Mastercard.",
-      "vigencia": "Vigencia: 30/11/2026",
-      "desc": "En Aguerrebere aprovechá estos beneficios con los siguientes medios de pago de Tu Banco:",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
-      "cobranding": "Recompensa"
-    },
-    {
       "nombre": "Paprika",
       "pctMax": 20,
       "url": "https://beneficios.brou.com.uy/moda/paprika",
@@ -581,18 +545,6 @@
       "tarjetas": "20% de descuento abonando con tarjetas de débito VISA, BROU Recompensa Mastercard y MI BROU Tarjeta Joven.",
       "vigencia": null,
       "desc": "Aprendé inglés en Executive",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
-      "cobranding": "Recompensa"
-    },
-    {
-      "nombre": "McDonald's",
-      "pctMax": 20,
-      "url": "https://beneficios.brou.com.uy/ensenanza/beneficio-mc-donalds",
-      "tarjetas": "20% de descuento en McDonald's con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard.",
-      "vigencia": "Vigencia: 30/11/2026",
-      "desc": "Durante noviembre, aprovechá 20% de descuento en McDonald's abonando con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard.",
       "categoria": "ensenanza",
       "red": null,
       "niveles": [],
