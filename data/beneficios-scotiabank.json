@@ -1,7 +1,7 @@
 {
   "fuente": "scotiabank.com.uy",
-  "actualizado": "2026-11-27T20:45:14.155Z",
-  "total": 66,
+  "actualizado": "2026-12-01T01:11:46.848Z",
+  "total": 61,
   "beneficios": [
     {
       "nombre": "PEDIDOSYA MARKET Y FARMACIAS",
@@ -123,7 +123,7 @@
       "cobranding": null
     },
     {
-      "nombre": "FLOREAL - PUNTA DEL ESTE",
+      "nombre": "RINCÓN DEL ÁGUILA",
       "url": null,
       "categoria": "Restaurantes",
       "pctMax": 25,
@@ -150,7 +150,7 @@
       "cobranding": null
     },
     {
-      "nombre": "NOA NOA",
+      "nombre": "MONAS",
       "url": null,
       "categoria": "Restaurantes",
       "pctMax": 25,
@@ -177,7 +177,7 @@
       "cobranding": null
     },
     {
-      "nombre": "VERMUTERIA",
+      "nombre": "CLUB DE PESCA EN LA CORONILLA",
       "url": null,
       "categoria": "Restaurantes",
       "pctMax": 25,
@@ -204,7 +204,7 @@
       "cobranding": null
     },
     {
-      "nombre": "ALVAREZ",
+      "nombre": "ADOQUÍN",
       "url": null,
       "categoria": "Restaurantes",
       "pctMax": 25,
@@ -231,7 +231,7 @@
       "cobranding": null
     },
     {
-      "nombre": "FEDERACIÓN",
+      "nombre": "RIO NIKKEI",
       "url": null,
       "categoria": "Restaurantes",
       "pctMax": 25,
@@ -248,137 +248,6 @@
       "vigencia": "Todos los días",
       "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
       "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "IBER",
-      "url": null,
-      "categoria": "Cafeterías y Salones de té",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        },
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "15% de ahorro con tarjetas de crédito y débito.",
-      "desc": "15% de ahorro con tarjetas de crédito y débito.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "TRANQUILO",
-      "url": null,
-      "categoria": "Cafeterías y Salones de té",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium.",
-      "desc": "25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "CASSIS",
-      "url": null,
-      "categoria": "Cafeterías y Salones de té",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium.",
-      "desc": "25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "SALMUERA",
-      "url": null,
-      "categoria": "Cafeterías y Salones de té",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas de crédito Platinum, Infinite, Gold y débito Premium.",
-      "desc": "25% de ahorro con tarjetas de crédito Platinum, Infinite, Gold y débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "BROWNIES LUIS",
-      "url": null,
-      "categoria": "Cafeterías y Salones de té",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium.",
-      "desc": "25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium.",
       "exclusivo": false,
       "red": null,
       "niveles": [
@@ -457,16 +326,16 @@
       "nombre": "MCONCEPT",
       "url": null,
       "categoria": "Vestimenta",
-      "pctMax": 15,
+      "pctMax": 25,
       "descuentos": [
         {
-          "pct": 15,
-          "texto": "15% de ahorro"
+          "pct": 25,
+          "texto": "25% de ahorro"
         }
       ],
-      "vigencia": "Todos los días",
-      "tarjetas": "15% de ahorro con tarjetas de crédito y débito.",
-      "desc": "15% de ahorro con tarjetas de crédito y débito.",
+      "vigencia": "Del 1 al 31 de Diciembre",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Scotiabank.",
+      "desc": "25% de ahorro con tarjetas de Crédito Scotiabank.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
@@ -476,16 +345,16 @@
       "nombre": "MISTRAL",
       "url": null,
       "categoria": "Vestimenta",
-      "pctMax": 15,
+      "pctMax": 25,
       "descuentos": [
         {
-          "pct": 15,
-          "texto": "15% de ahorro"
+          "pct": 25,
+          "texto": "25% de ahorro"
         }
       ],
-      "vigencia": "Todos los días",
-      "tarjetas": "15% de ahorro con tarjetas de crédito y débito.",
-      "desc": "15% de ahorro con tarjetas de crédito y débito.",
+      "vigencia": "Del 1 al 31 de Diciembre",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Scotiabank.",
+      "desc": "25% de ahorro con tarjetas de Crédito Scotiabank.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
@@ -495,16 +364,16 @@
       "nombre": "BROOKSFIELD",
       "url": null,
       "categoria": "Vestimenta",
-      "pctMax": 15,
+      "pctMax": 25,
       "descuentos": [
         {
-          "pct": 15,
-          "texto": "15% de ahorro"
+          "pct": 25,
+          "texto": "25% de ahorro"
         }
       ],
-      "vigencia": "Todos los días",
-      "tarjetas": "15% de ahorro con tarjetas de crédito y débito.",
-      "desc": "15% de ahorro con tarjetas de crédito y débito.",
+      "vigencia": "Del 1 al 31 de Diciembre",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Scotiabank.",
+      "desc": "25% de ahorro con tarjetas de Crédito Scotiabank.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
@@ -1076,16 +945,16 @@
       "nombre": "LAVAKAN",
       "url": null,
       "categoria": "Mascotas",
-      "pctMax": 25,
+      "pctMax": 15,
       "descuentos": [
         {
-          "pct": 25,
-          "texto": "25% de ahorro"
+          "pct": 15,
+          "texto": "15% de ahorro"
         }
       ],
-      "vigencia": "Del 26 al 30 de Noviembre",
-      "tarjetas": "25% de ahorro con tarjetas de crédito Platinum, Infinite, Gold y débito Premium.",
-      "desc": "25% de ahorro con tarjetas de crédito Platinum, Infinite, Gold y débito Premium.",
+      "vigencia": "Todos los días",
+      "tarjetas": "15% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y débito Premium.",
+      "desc": "15% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y débito Premium.",
       "exclusivo": false,
       "red": null,
       "niveles": [
