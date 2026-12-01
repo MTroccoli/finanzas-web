@@ -1,6 +1,6 @@
 {
   "fuente": "OCA",
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-01",
   "beneficios": [
     {
       "nombre": "Blackfriday Y Cyber Monday Tc",
@@ -8,6 +8,19 @@
       "pctMax": null,
       "url": "https://ocablue.uy/beneficio-ampliado.html?name=blackfriday-y-cyber-monday-tc&id=bltd1debe57fb264dd0",
       "categoria": "eccomerce",
+      "tarjetas": "Abrir cuenta gratis",
+      "vigencia": null,
+      "desc": null,
+      "red": "OCA",
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Coca Cola",
+      "corto": "Coca Cola",
+      "pctMax": null,
+      "url": "https://ocablue.uy/beneficio-ampliado.html?name=coca-cola&id=blt34e6e6b7cc571a2b",
+      "categoria": "supermercado",
       "tarjetas": "Abrir cuenta gratis",
       "vigencia": null,
       "desc": null,
