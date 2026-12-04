@@ -1,8 +1,8 @@
 {
   "fuente": "BROU",
   "url": "https://beneficios.brou.com.uy/beneficios",
-  "fecha": "2026-12-01",
-  "total": 87,
+  "fecha": "2026-12-04",
+  "total": 103,
   "beneficios": [
     {
       "nombre": "Banco Hipotecario del Uruguay",
@@ -28,6 +28,30 @@
       "niveles": [
         "Clásica"
       ],
+      "cobranding": null
+    },
+    {
+      "nombre": "Cabify - Go to Work",
+      "pctMax": 100,
+      "url": "https://beneficios.brou.com.uy/ensenanza/cabify-go-to-work",
+      "tarjetas": "100% de descuento en tu segundo viaje del día con Cabify y Mastercard.",
+      "vigencia": "Vigencia: 31/12/2026",
+      "desc": "Del 1 al 31 de diciembre de 2026, realizá un viaje con Cabify que finalice entre las 7:00 y las 10:00 horas, abonando con tu tarjeta Mastercard, y recibí un voucher con un 100% de descuento para tu próximo viaje durante ese mismo día.",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Cabify Mastercard - Nuevos usuarios",
+      "pctMax": 50,
+      "url": "https://beneficios.brou.com.uy/ensenanza/cabifymastercard",
+      "tarjetas": "Cabify Mastercard - Nuevos usuarios",
+      "vigencia": "Vigencia: 31/12/2026",
+      "desc": "Cabify Mastercard - Nuevos usuarios",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
+      "niveles": [],
       "cobranding": null
     },
     {
@@ -123,15 +147,45 @@
       "cobranding": "Recompensa"
     },
     {
+      "nombre": "Cabify",
+      "pctMax": 30,
+      "url": "https://beneficios.brou.com.uy/ensenanza/cabify",
+      "tarjetas": "Con el código \"BROUDIC30\" obtenés 4 viajes hasta el 31 de diciembre con un 30% de descuento en la zona de Montevideo y Maldonado, abonando con tarjetas de crédito y débito VISA, BROU Recompensa Master",
+      "vigencia": "Vigencia: 31/12/2026",
+      "desc": "Aprovechá el siguiente beneficio con Cabify",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Semana BROU en CUATROASES",
+      "pctMax": 25,
+      "url": "https://beneficios.brou.com.uy/PYMES-BENEFICIO/semana-brou-en-cuatroases",
+      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum, Infinite, Internacional y Oro y BROU Recompensa Mastercard Platinum, Internacional, Oro y Black.",
+      "vigencia": "Semana BROU en CUATROASES",
+      "desc": "Semana BROU en CUATROASES",
+      "categoria": "PYMES-BENEFICIO",
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Black",
+        "Gold"
+      ],
+      "cobranding": "Recompensa"
+    },
+    {
       "nombre": "Cuatroases",
       "pctMax": 25,
       "url": "https://beneficios.brou.com.uy/moda/cuatroases",
-      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum y Black y BROU Recompensa Mastercard Platinum y Black.",
+      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum, Infinite y Black y BROU Recompensa Mastercard Platinum y Black.",
       "vigencia": "Vigencia: 28/02/2027",
       "desc": "Disfrutá de los descuentos que te ofrece Tu Banco en Cuatroases pagando con los Medios de Pago seleccionados",
       "categoria": "moda",
       "red": null,
       "niveles": [
+        "Infinite",
         "Platinum",
         "Black"
       ],
@@ -145,6 +199,21 @@
       "vigencia": "Vigencia: 28/02/2027",
       "desc": "Disfrutá de los descuentos que te ofrece Tu Banco en La Dolfina pagando con los Medios de Pago seleccionados",
       "categoria": "moda",
+      "red": null,
+      "niveles": [
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Semana BROU en DISTRICOMP",
+      "pctMax": 25,
+      "url": "https://beneficios.brou.com.uy/ensenanza/districomp-semanabrou",
+      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum y BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Semana BROU en DISTRICOMP",
+      "desc": "Semana BROU en DISTRICOMP",
+      "categoria": "ensenanza",
       "red": null,
       "niveles": [
         "Platinum",
@@ -193,6 +262,22 @@
       "categoria": "ensenanza",
       "red": null,
       "niveles": [
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Universo Binario",
+      "pctMax": 25,
+      "url": "https://beneficios.brou.com.uy/ensenanza/semana-brou-universo-binario",
+      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum e Infinite y BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Vigencia: 24/12/2026",
+      "desc": "Hasta 25% de descuento en Universo Binario con tarjetas BROU.",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [
+        "Infinite",
         "Platinum",
         "Black"
       ],
@@ -286,31 +371,31 @@
       "nombre": "TOTO",
       "pctMax": 25,
       "url": "https://beneficios.brou.com.uy/ensenanza/toto",
-      "tarjetas": "25% de descuento con tarjetas de crédito Black, Platinum o superiores.",
-      "vigencia": "25% y 15% de descuento los lunes, martes y miércoles en TOTO.",
-      "desc": "En TOTO, los lunes, martes y miércoles, aprovechá:",
+      "tarjetas": "25% de descuento con tarjetas de crédito BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Hasta 25% de descuento en TOTO los lunes, martes y miércoles, y todos los días del 7 al 13 de diciem",
+      "desc": "Hasta 25% de descuento en TOTO los lunes, martes y miércoles, y todos los días del 7 al 13 de diciembre.",
       "categoria": "ensenanza",
-      "red": null,
+      "red": "Mastercard",
       "niveles": [
         "Platinum",
         "Black"
       ],
-      "cobranding": null
+      "cobranding": "Recompensa"
     },
     {
       "nombre": "skechers",
       "pctMax": 25,
       "url": "https://beneficios.brou.com.uy/ensenanza/skechers",
-      "tarjetas": "25% de descuento con tarjetas de crédito Black, Platinum o superiores.",
-      "vigencia": "25 y 15% de descuento los lunes, martes y miércoles en SKECHERS.",
-      "desc": "25 y 15% de descuento los lunes, martes y miércoles en SKECHERS.",
+      "tarjetas": "25% de descuento con tarjetas de crédito BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Hasta 25% de descuento en Skechers los lunes, martes y miércoles, y todos los días del 7 al 13 de di",
+      "desc": "Hasta 25% de descuento en Skechers los lunes, martes y miércoles, y todos los días del 7 al 13 de diciembre.",
       "categoria": "ensenanza",
-      "red": null,
+      "red": "Mastercard",
       "niveles": [
         "Platinum",
         "Black"
       ],
-      "cobranding": null
+      "cobranding": "Recompensa"
     },
     {
       "nombre": "Dixie",
@@ -374,6 +459,21 @@
       "cobranding": "Recompensa"
     },
     {
+      "nombre": "Semana BROU en El Rey Del Entretenimiento",
+      "pctMax": 25,
+      "url": "https://beneficios.brou.com.uy/ensenanza/el-rey-del-entretenimiento-semanabrou",
+      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum y BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Semana BROU en El Rey Del Entretenimiento",
+      "desc": "Semana BROU en El Rey Del Entretenimiento",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": "Recompensa"
+    },
+    {
       "nombre": "Farmacias Asociación Española",
       "pctMax": 20,
       "url": "https://beneficios.brou.com.uy/salud-estetica/Beneficio_LaEspañola",
@@ -407,6 +507,22 @@
       "categoria": "espectaculos",
       "red": "Mastercard",
       "niveles": [],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Las Piedras Shopping Semana BROU",
+      "pctMax": 20,
+      "url": "https://beneficios.brou.com.uy/ensenanza/las-piedras-shopping-semana-brou",
+      "tarjetas": "20% de descuento con tarjetas de crédito BROU VISA Platinum e Infinite y BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Las Piedras Shopping Semana BROU",
+      "desc": "Las Piedras Shopping Semana BROU",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
       "cobranding": "Recompensa"
     },
     {
@@ -461,6 +577,22 @@
       "cobranding": "Recompensa"
     },
     {
+      "nombre": "Costa Urbana Shopping",
+      "pctMax": 20,
+      "url": "https://beneficios.brou.com.uy/ensenanza/costaurbana",
+      "tarjetas": "20% de descuento con tarjetas de crédito BROU VISA Platinum e Infinite y BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Vigencia: 11/12/2026",
+      "desc": "Costa Urbana Shopping",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": "Recompensa"
+    },
+    {
       "nombre": "Óptica Net",
       "pctMax": 20,
       "url": "https://beneficios.brou.com.uy/salud-estetica/OPticaNet_Estetica",
@@ -485,6 +617,18 @@
         "Platinum",
         "Black"
       ],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Tiendas Montevideo",
+      "pctMax": 20,
+      "url": "https://beneficios.brou.com.uy/ensenanza/tiendas-montevideo",
+      "tarjetas": "20% de descuento con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard.",
+      "vigencia": "Vigencia: 22/12/2026",
+      "desc": "Hasta 20% de descuento en accesorios de decoración y Navidad con tarjetas BROU.",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
       "cobranding": "Recompensa"
     },
     {
@@ -518,6 +662,18 @@
       "tarjetas": "En la Liga de Basketball de Soriano, abonando con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, y tarjetas de débito BROU VISA y BROU Recompensa Mastercard, aprovechá un 20% de descuento",
       "vigencia": "Vigencia: 14/03/2027",
       "desc": "Liga de Basketball de Soriano",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Feria Ideas+",
+      "pctMax": 20,
+      "url": "https://beneficios.brou.com.uy/ensenanza/feria-ideas",
+      "tarjetas": "Del 1 al 24 de diciembre de 2026, disfrutá de Feria Ideas+ y aprovechá un 20% de descuento en tus compras abonando con tarjetas de crédito y débito BROU VISA y BROU Recompensa Mastercard, y tarjetas d",
+      "vigencia": "Vigencia: 24/12/2026",
+      "desc": "Del 1 al 24 de diciembre de 2026, disfrutá de Feria Ideas+ y aprovechá un 20% de descuento en tus compras abonando con tarjetas de crédito y débito BROU VISA y BROU Recompensa Mastercard, y tarjetas de crédito BROU PYME Mastercard y BROU Agro VISA.",
       "categoria": "ensenanza",
       "red": null,
       "niveles": [],
@@ -577,6 +733,33 @@
       "cobranding": null
     },
     {
+      "nombre": "IPlace",
+      "pctMax": 15,
+      "url": "https://beneficios.brou.com.uy/ensenanza/iplace",
+      "tarjetas": "Del 18 al 24 de diciembre de 2026, abonando con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, aprovechá estos beneficios en iPlace:",
+      "vigencia": "Vigencia: 24/12/2026",
+      "desc": "Del 18 al 24 de diciembre de 2026, abonando con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, aprovechá estos beneficios en iPlace:",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "MI BELLEZA",
+      "pctMax": 15,
+      "url": "https://beneficios.brou.com.uy/ensenanza/mi-belleza",
+      "tarjetas": "15% de descuento con tarjetas de crédito BROU VISA Platinum y BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Vigencia: 13/12/2026",
+      "desc": "Disfrutá de hasta un 15% de descuento en MI BELLEZA con medios de pago de Tu Banco.",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": "Recompensa"
+    },
+    {
       "nombre": "Beneficios Para Vos con BROU A MANO Comercios",
       "pctMax": 15,
       "url": "https://beneficios.brou.com.uy/ensenanza/beneficios-para-vos-con-brou-a-mano-comercios",
@@ -586,6 +769,33 @@
       "categoria": "ensenanza",
       "red": "Mastercard",
       "niveles": [],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "La Serena - Festival de la Canción",
+      "pctMax": 15,
+      "url": "https://beneficios.brou.com.uy/ensenanza/la-serena-festival-de-la-cancion",
+      "tarjetas": "Preventa exclusiva con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, desde el 2 de diciembre a las 18 h hasta el 4 de diciembre a las 18 h.",
+      "vigencia": "Vigencia: 09/01/2027",
+      "desc": "La Serena - Festival de la Canción",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "LOI",
+      "pctMax": 15,
+      "url": "https://beneficios.brou.com.uy/ensenanza/loi",
+      "tarjetas": "15% de descuento con tarjetas de crédito BROU VISA Platinum y BROU Recompensa Mastercard Platinum y Black.",
+      "vigencia": "Vigencia: 13/12/2026",
+      "desc": "Aprovechá estos beneficios en LOI con las tarjetas seleccionadas de Tu Banco",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [
+        "Platinum",
+        "Black"
+      ],
       "cobranding": "Recompensa"
     },
     {
@@ -664,13 +874,13 @@
       "nombre": "Micro Macro",
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/ensenanza/micro-macro",
-      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard, y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME Mastercard Platinum.",
+      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard, BROU Recompensa VISA Infinite y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME Ma",
       "vigencia": "Vigencia: 30/04/2027",
       "desc": "Aprovecha estos beneficios en Micro Macro con las tarjetas seleccionadas de Tu Banco",
       "categoria": "ensenanza",
-      "red": "Mastercard",
+      "red": null,
       "niveles": [
-        "Platinum"
+        "Infinite"
       ],
       "cobranding": "Recompensa"
     },
@@ -690,13 +900,13 @@
       "nombre": "El Dorado",
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/hogar/SUPERMERCADOS-EL-DORADO",
-      "tarjetas": "Todos los Martes y Jueves, tenés un descuento del 10% abonando con tarjetas de crédito BROU Recompensa Mastercard, y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME Mastercard Platinum.",
+      "tarjetas": "Todos los Martes y Jueves, tenés un descuento del 10% abonando con tarjetas de crédito BROU Recompensa Mastercard, BROU Recompensa VISA Infinite y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME",
       "vigencia": "Vigencia: 30/04/2027",
       "desc": "Aprovecha estos beneficios en El Dorado con las tarjetas seleccionadas de Tu Banco",
       "categoria": "hogar",
-      "red": "Mastercard",
+      "red": null,
       "niveles": [
-        "Platinum"
+        "Infinite"
       ],
       "cobranding": "Recompensa"
     },
@@ -766,13 +976,13 @@
       "nombre": "Macromercado",
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/ensenanza/macro-mercado",
-      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard, y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME Mastercard Platinum.",
+      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard, BROU Recompensa VISA Infinite y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME Ma",
       "vigencia": "Vigencia: 30/04/2027",
       "desc": "Aprovecha estos beneficios en Macromercado con las tarjetas seleccionadas de Tu Banco",
       "categoria": "ensenanza",
-      "red": "Mastercard",
+      "red": null,
       "niveles": [
-        "Platinum"
+        "Infinite"
       ],
       "cobranding": "Recompensa"
     },
@@ -780,12 +990,14 @@
       "nombre": "Farmacias",
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/salud-estetica/Farmacias",
-      "tarjetas": "La promoción comprende un 10% de descuento en el rubro FARMACIAS todos los miércoles, sábados y domingos abonando con Tarjetas de Crédito BROU Recompensa Mastercard, y Tarjetas de Crédito BROU PYME Ma",
+      "tarjetas": "La promoción comprende un 10% de descuento en el rubro FARMACIAS todos los miércoles, sábados y domingos abonando con Tarjetas de Crédito BROU Recompensa Mastercard, BROU Recompensa VISA Infinite, y T",
       "vigencia": "Vigencia: 30/04/2027",
-      "desc": "La promoción comprende un 10% de descuento en el rubro FARMACIAS todos los miércoles, sábados y domingos abonando con Tarjetas de Crédito BROU Recompensa Mastercard, y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME Mastercard Platinum.",
+      "desc": "La promoción comprende un 10% de descuento en el rubro FARMACIAS todos los miércoles, sábados y domingos abonando con Tarjetas de Crédito BROU Recompensa Mastercard, BROU Recompensa VISA Infinite, y Tarjetas de Crédito BROU PYME Mastercard y BROU PYME Mastercard Platinum.",
       "categoria": "salud-estetica",
-      "red": "Mastercard",
-      "niveles": [],
+      "red": null,
+      "niveles": [
+        "Infinite"
+      ],
       "cobranding": "Recompensa"
     },
     {
@@ -806,48 +1018,56 @@
       "nombre": "TaTa",
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/ensenanza/tata-2026",
-      "tarjetas": "Todos los Martes y Jueves hasta el 30 de abril de 2027 tenés un descuento del 10% abonando con tarjetas de crédito Mastercard BROU Recompensa.",
+      "tarjetas": "Todos los Martes y Jueves hasta el 30 de abril de 2027 tenés un descuento del 10% abonando con tarjetas de crédito Mastercard BROU Recompensa y BROU Recompensa VISA Infinite.",
       "vigencia": "Vigencia: 30/04/2027",
       "desc": "Mundial 2026 – Armar la previa",
       "categoria": "ensenanza",
-      "red": "Mastercard",
-      "niveles": [],
+      "red": null,
+      "niveles": [
+        "Infinite"
+      ],
       "cobranding": "Recompensa"
     },
     {
       "nombre": "Tienda Inglesa",
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/ensenanza/tienda-inglesa",
-      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard.",
+      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard y BROU Recompensa VISA Infinite.",
       "vigencia": "Vigencia: 30/04/2027",
       "desc": "Aprovecha estos beneficios en Tienda Inglesa con las tarjetas seleccionadas de Tu Banco",
       "categoria": "ensenanza",
-      "red": "Mastercard",
-      "niveles": [],
+      "red": null,
+      "niveles": [
+        "Infinite"
+      ],
       "cobranding": "Recompensa"
     },
     {
       "nombre": "Red Expres",
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/ensenanza/red-expres",
-      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard.",
+      "tarjetas": "Todos los martes y jueves tenés un 10% de descuento abonando con tarjetas de crédito BROU Recompensa Mastercard y BROU Recompensa VISA Infinite.",
       "vigencia": "Vigencia: 30/04/2027",
       "desc": "Aprovecha estos beneficios en Red Expres con las tarjetas seleccionadas de Tu Banco",
       "categoria": "ensenanza",
-      "red": "Mastercard",
-      "niveles": [],
+      "red": null,
+      "niveles": [
+        "Infinite"
+      ],
       "cobranding": "Recompensa"
     },
     {
       "nombre": "Combustible en Estaciones ANCAP",
       "pctMax": 5,
       "url": "https://beneficios.brou.com.uy/transporte/Recompensa-Combustible ",
-      "tarjetas": "La promoción comprende un 5% de descuento en combustibles en Estaciones ANCAP los días lunes y viernes abonando con Tarjetas de Crédito BROU Recompensa Mastercard, Tarjetas de Crédito BROU PYME Master",
+      "tarjetas": "La promoción comprende un 5% de descuento en combustibles en Estaciones ANCAP los días lunes y viernes abonando con Tarjetas de Crédito BROU Recompensa Mastercard, BROU Recompensa VISA Infinite y Tarj",
       "vigencia": "Vigencia: 30/04/2027",
       "desc": "Combustible en Estaciones ANCAP",
       "categoria": "transporte",
-      "red": "Mastercard",
-      "niveles": [],
+      "red": null,
+      "niveles": [
+        "Infinite"
+      ],
       "cobranding": "Recompensa"
     },
     {
@@ -1077,6 +1297,18 @@
       "desc": "Del 19 de noviembre al 13 de diciembre de 2026, disfrutá de un 2x1 en refrescos, aguas y cervezas en shows seleccionados de Antel Arena, abonando con tus tarjetas de crédito, débito o prepago BROU Mastercard.",
       "categoria": "ensenanza",
       "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Grupo Disco - Envio gratis",
+      "pctMax": null,
+      "url": "https://beneficios.brou.com.uy/ensenanza/grupo-disco-envio-gratis",
+      "tarjetas": "Envío gratis en compras online desde $600 en Disco, Devoto, Fresh Market y Géant con Mastercard.",
+      "vigencia": "Vigencia: 31/12/2026",
+      "desc": "Grupo Disco - Envio gratis",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
       "niveles": [],
       "cobranding": null
     },
