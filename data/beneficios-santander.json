@@ -1,7 +1,7 @@
 {
   "fuente": "santander.com.uy",
-  "actualizado": "2026-11-30T23:39:32.077Z",
-  "total": 325,
+  "actualizado": "2026-12-04T19:19:49.477Z",
+  "total": 323,
   "beneficios": [
     {
       "nombre": "Optica Estela Jinchuk",
@@ -2074,17 +2074,6 @@
       "cobranding": null
     },
     {
-      "nombre": "Baleine - The Kul Store",
-      "url": "https://www.santander.com.uy/beneficios/baleine-kul-store",
-      "pctMax": 15,
-      "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "El descuento se efectúa en el punto de venta.",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
       "nombre": "Macushop - The Kul Store",
       "url": "https://www.santander.com.uy/beneficios/macushop-kul-store",
       "pctMax": 15,
@@ -2201,17 +2190,6 @@
       "vigencia": null,
       "tarjetas": "• Tope de Devolución: el mismo se calcula por tipo de tarjeta:",
       "desc": "• Los descuentos aplican a las tarjetas de DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de Ley 19.21",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "Ocho Nudos",
-      "url": "https://www.santander.com.uy/beneficios/ocho-nudos",
-      "pctMax": 25,
-      "vigencia": null,
-      "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
-      "desc": "• Los descuentos aplican a las tarjetas de CRÉDITO y DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de",
       "red": null,
       "niveles": [],
       "cobranding": null
@@ -2564,6 +2542,17 @@
       "vigencia": null,
       "tarjetas": "Tarjetas de crédito",
       "desc": "El descuento se efectúa en el punto de venta.",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Nike",
+      "url": "https://www.santander.com.uy/beneficios/nike",
+      "pctMax": null,
+      "vigencia": null,
+      "tarjetas": "Tarjetas de crédito",
+      "desc": "El comercio acepta canje de Puntos Soy Santander.",
       "red": null,
       "niveles": [],
       "cobranding": null
@@ -3196,28 +3185,6 @@
       "cobranding": null
     },
     {
-      "nombre": "Dropz - The Kul Store",
-      "url": "https://www.santander.com.uy/beneficios/dropz-kul-store",
-      "pctMax": 15,
-      "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "El descuento se efectúa en el punto de venta.",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "Especie Humana - The Kul Store",
-      "url": "https://www.santander.com.uy/beneficios/especie-humana-kul-store",
-      "pctMax": 15,
-      "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "Especie Humana - The Kul Store",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
       "nombre": "Manu.be - The Kul Store",
       "url": "https://www.santander.com.uy/beneficios/manube-kul-store",
       "pctMax": 15,
@@ -3356,17 +3323,6 @@
       "vigencia": null,
       "tarjetas": "Descuento válido para mensualidades pagas con débito automático de tarjeta de crédito, y para compra de membresías de mínimo 3 meses con tarjeta de débito o crédito.",
       "desc": "Descuento válido para mensualidades pagas con débito automático de tarjeta de crédito, y para compra de membresías de mínimo 3 meses con tarjeta de débito o crédito.",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "PedidosYa",
-      "url": "https://www.santander.com.uy/beneficios/pedidosya-0",
-      "pctMax": 15,
-      "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "Fecha: Válido días Martes y Sábados desde 11/04/2026 al 31/01/2027.",
       "red": null,
       "niveles": [],
       "cobranding": null
@@ -3572,6 +3528,28 @@
     {
       "nombre": "Popa Pastelería & Café",
       "url": "https://www.santander.com.uy/beneficios/popa-pasteleria-cafe",
+      "pctMax": 25,
+      "vigencia": null,
+      "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
+      "desc": "• Los descuentos aplican a las tarjetas de CRÉDITO y DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Malafama",
+      "url": "https://www.santander.com.uy/beneficios/malafama",
+      "pctMax": 25,
+      "vigencia": null,
+      "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
+      "desc": "• Los descuentos aplican a las tarjetas de CRÉDITO y DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Dos Hermanas",
+      "url": "https://www.santander.com.uy/beneficios/dos-hermanas",
       "pctMax": 25,
       "vigencia": null,
       "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
