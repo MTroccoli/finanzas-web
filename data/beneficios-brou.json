@@ -1,7 +1,7 @@
 {
   "fuente": "BROU",
   "url": "https://beneficios.brou.com.uy/beneficios",
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-08",
   "total": 103,
   "beneficios": [
     {
@@ -775,12 +775,16 @@
       "nombre": "La Serena - Festival de la Canción",
       "pctMax": 15,
       "url": "https://beneficios.brou.com.uy/ensenanza/la-serena-festival-de-la-cancion",
-      "tarjetas": "Preventa exclusiva con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, desde el 2 de diciembre a las 18 h hasta el 4 de diciembre a las 18 h.",
+      "tarjetas": "15% de descuento en entradas y merchandising del evento abonando con tarjetas de crédito BROU VISA Platinum e Infinite y BROU Recompensa Mastercard Platinum y Black.",
       "vigencia": "Vigencia: 09/01/2027",
       "desc": "La Serena - Festival de la Canción",
       "categoria": "ensenanza",
       "red": null,
-      "niveles": [],
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
       "cobranding": "Recompensa"
     },
     {
