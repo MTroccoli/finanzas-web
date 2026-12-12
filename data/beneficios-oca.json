@@ -1,6 +1,6 @@
 {
   "fuente": "OCA",
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-12",
   "beneficios": [
     {
       "nombre": "Coca Cola",
@@ -283,19 +283,6 @@
       "niveles": [
         "Blue"
       ],
-      "cobranding": null
-    },
-    {
-      "nombre": "prestamo60dias",
-      "corto": "prestamo60dias",
-      "pctMax": null,
-      "url": "https://ocablue.uy/beneficio-ampliado.html?name=prestamo60dias&id=bltfd7002ecfe671b00",
-      "categoria": "General",
-      "tarjetas": "Abrir cuenta gratis",
-      "vigencia": null,
-      "desc": null,
-      "red": "OCA",
-      "niveles": [],
       "cobranding": null
     },
     {
