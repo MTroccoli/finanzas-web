@@ -1,8 +1,8 @@
 {
   "fuente": "BROU",
   "url": "https://beneficios.brou.com.uy/beneficios",
-  "fecha": "2026-12-08",
-  "total": 103,
+  "fecha": "2026-12-12",
+  "total": 101,
   "beneficios": [
     {
       "nombre": "Banco Hipotecario del Uruguay",
@@ -577,22 +577,6 @@
       "cobranding": "Recompensa"
     },
     {
-      "nombre": "Costa Urbana Shopping",
-      "pctMax": 20,
-      "url": "https://beneficios.brou.com.uy/ensenanza/costaurbana",
-      "tarjetas": "20% de descuento con tarjetas de crédito BROU VISA Platinum e Infinite y BROU Recompensa Mastercard Platinum y Black.",
-      "vigencia": "Vigencia: 11/12/2026",
-      "desc": "Costa Urbana Shopping",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": "Recompensa"
-    },
-    {
       "nombre": "Óptica Net",
       "pctMax": 20,
       "url": "https://beneficios.brou.com.uy/salud-estetica/OPticaNet_Estetica",
@@ -963,18 +947,6 @@
         "Platinum"
       ],
       "cobranding": "Recompensa"
-    },
-    {
-      "nombre": "SIUR - Black Friday 2026",
-      "pctMax": 10,
-      "url": "https://beneficios.brou.com.uy/ensenanza/siur-black-friday-2026",
-      "tarjetas": null,
-      "vigencia": "Vigencia: 09/12/2026",
-      "desc": "SIUR - Black Friday 2026",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
     },
     {
       "nombre": "Macromercado",
