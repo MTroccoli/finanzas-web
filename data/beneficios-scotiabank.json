@@ -1,7 +1,7 @@
 {
   "fuente": "scotiabank.com.uy",
-  "actualizado": "2026-12-08T01:22:46.830Z",
-  "total": 65,
+  "actualizado": "2026-12-12T05:13:19.980Z",
+  "total": 62,
   "beneficios": [
     {
       "nombre": "TRES CRUCES SHOPPING",
@@ -29,52 +29,6 @@
       "exclusivo": false,
       "red": null,
       "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "TRES CRUCES SHOPPING - IVA OFF",
-      "url": null,
-      "categoria": "Destacados",
-      "pctMax": 15,
-      "descuentos": [
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "11 de Diciembre",
-      "tarjetas": "15% de ahorro adicional con Tarjetas de crédito Visa Infinite, Visa Platinum, American Express Gold y American Express Platinum.",
-      "desc": "Descuento del IVA con horario extendido hasta las 00:00 am",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "MONTEVIDEO SHOPPING - IVA OFF",
-      "url": null,
-      "categoria": "Destacados",
-      "pctMax": 15,
-      "descuentos": [
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "11 de Diciembre",
-      "tarjetas": "15% de ahorro adicional con Tarjetas de crédito Visa Infinite, Visa Platinum, American Express Gold y American Express Platinum.",
-      "desc": "Descuento del IVA con horario extendido hasta las 02:00 am",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
       "cobranding": null
     },
     {
@@ -115,6 +69,41 @@
       "niveles": [
         "Platinum"
       ],
+      "cobranding": null
+    },
+    {
+      "nombre": "TELEPEAJE",
+      "url": null,
+      "categoria": "Destacados",
+      "pctMax": 50,
+      "descuentos": [
+        {
+          "pct": 50,
+          "texto": "50% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "The Platinum Card American Express (excl. ConnectMiles)",
+      "desc": "50% de ahorro todos los días en telepeajes. Tope $1.200/mes.",
+      "exclusivo": false,
+      "red": "Amex",
+      "niveles": [
+        "Platinum"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "TIENDA INGLESA",
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Supermercados/tienda-inglesa",
+      "categoria": "Destacados",
+      "pctMax": null,
+      "descuentos": [],
+      "vigencia": "Todos los días",
+      "tarjetas": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
+      "desc": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
       "cobranding": null
     },
     {
@@ -395,27 +384,6 @@
       "exclusivo": false,
       "red": null,
       "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "TELEPEAJE",
-      "url": null,
-      "categoria": "The Platinum Card Amex",
-      "pctMax": 50,
-      "descuentos": [
-        {
-          "pct": 50,
-          "texto": "50% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "The Platinum Card American Express (excl. ConnectMiles)",
-      "desc": "50% de ahorro todos los días en telepeajes. Tope $1.200/mes.",
-      "exclusivo": false,
-      "red": "Amex",
-      "niveles": [
-        "Platinum"
-      ],
       "cobranding": null
     },
     {
@@ -1204,20 +1172,6 @@
       "cobranding": null
     },
     {
-      "nombre": "TIENDA INGLESA",
-      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Supermercados/tienda-inglesa",
-      "categoria": "Supermercados",
-      "pctMax": null,
-      "descuentos": [],
-      "vigencia": "Todos los días",
-      "tarjetas": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
-      "desc": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
       "nombre": "PORTISUR",
       "url": null,
       "categoria": "Supermercados",
@@ -1319,25 +1273,6 @@
       "vigencia": "Todos los días",
       "tarjetas": "15% de ahorro con tarjetas de Crédito y Débito.",
       "desc": "15% de ahorro con tarjetas de Crédito y Débito.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "MAXIMSTORE",
-      "url": null,
-      "categoria": "Tecnología",
-      "pctMax": 15,
-      "descuentos": [
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "15% de ahorro con tarjetas de crédito.",
-      "desc": "15% de ahorro con tarjetas de crédito.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
