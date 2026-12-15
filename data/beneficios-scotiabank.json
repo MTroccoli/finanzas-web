@@ -1,38 +1,24 @@
 {
   "fuente": "scotiabank.com.uy",
-  "actualizado": "2026-12-12T05:13:19.980Z",
-  "total": 62,
+  "actualizado": "2026-12-15T09:34:26.547Z",
+  "total": 74,
   "beneficios": [
     {
-      "nombre": "TRES CRUCES SHOPPING",
+      "nombre": "SOMBRILLAS",
       "url": null,
       "categoria": "Destacados",
       "pctMax": null,
       "descuentos": [],
-      "vigencia": "Todos los días",
-      "tarjetas": "Cada $1.500 en compras con tus tarjetas de crédito Scotiabank, + $650 te llevás una reposera plegable",
-      "desc": "Cada $1.500 en compras con tus tarjetas de crédito Scotiabank, + $650 te llevás una reposera plegable",
+      "vigencia": "4 de enero",
+      "tarjetas": "Presentá tu tarjeta de crédito Scotiabank y tu cédula de identidad, y llevate una sombrilla para disfrutar el verano.",
+      "desc": "Te esperamos en nuestra sucursal de Gorlero.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "MONTEVIDEO SHOPPING",
-      "url": null,
-      "categoria": "Destacados",
-      "pctMax": null,
-      "descuentos": [],
-      "vigencia": "Todos los días",
-      "tarjetas": "Cada $2.000 en compras con tarjetas de crédito Scotiabank, podés llevarte regalos exclusivos para disfrutar este verano.",
-      "desc": "Cada $2.000 en compras con tarjetas de crédito Scotiabank, podés llevarte regalos exclusivos para disfrutar este verano.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "PEDIDOSYA MARKET Y FARMACIAS",
+      "nombre": "CARRERA SAN FERNANDO",
       "url": null,
       "categoria": "Destacados",
       "pctMax": 15,
@@ -42,74 +28,281 @@
           "texto": "15% de ahorro"
         }
       ],
-      "vigencia": "Todos los días",
-      "tarjetas": "15% de ahorro con tarjetas de crédito.",
-      "desc": "15% de ahorro con tarjetas de crédito.",
+      "vigencia": "7 de enero",
+      "tarjetas": "15% de ahorro en tu inscripción con tus tarjetas Scotiabank.",
+      "desc": "15% de ahorro en tu inscripción con tus tarjetas Scotiabank.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "COMBUSTIBLE",
+      "nombre": "TORNEO DE GOLF",
       "url": null,
       "categoria": "Destacados",
-      "pctMax": 10,
+      "pctMax": 15,
       "descuentos": [
         {
-          "pct": 10,
-          "texto": "10% de ahorro"
+          "pct": 15,
+          "texto": "15% de ahorro"
         }
       ],
-      "vigencia": "Jueves y Domingos",
-      "tarjetas": "10% de ahorro jueves y domingos, con tus tarjetas The Platinum Card. En carga de combustible.",
-      "desc": "10% de ahorro jueves y domingos, con tus tarjetas The Platinum Card. En carga de combustible.",
+      "vigencia": "9 de enero",
+      "tarjetas": "15% de ahorro en tu inscripción con tus tarjetas Scotiabank.",
+      "desc": "15% de ahorro en tu inscripción con tus tarjetas Scotiabank.",
       "exclusivo": false,
       "red": null,
-      "niveles": [
-        "Platinum"
-      ],
+      "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "TELEPEAJE",
+      "nombre": "CONCIERTO DE LA SIERRA",
       "url": null,
       "categoria": "Destacados",
-      "pctMax": 50,
+      "pctMax": 15,
       "descuentos": [
         {
-          "pct": 50,
-          "texto": "50% de ahorro"
+          "pct": 15,
+          "texto": "15% de ahorro"
         }
       ],
-      "vigencia": "Todos los días",
-      "tarjetas": "The Platinum Card American Express (excl. ConnectMiles)",
-      "desc": "50% de ahorro todos los días en telepeajes. Tope $1.200/mes.",
+      "vigencia": "9 de enero",
+      "tarjetas": "15% de ahorro con tarjetas de crédito Infinite y The Platinum Card American Express.",
+      "desc": "Viví el Concierto de la Sierra junto a Gustavo Casenave.",
       "exclusivo": false,
       "red": "Amex",
       "niveles": [
+        "Infinite",
         "Platinum"
       ],
       "cobranding": null
     },
     {
-      "nombre": "TIENDA INGLESA",
-      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Supermercados/tienda-inglesa",
+      "nombre": "CARRERA 5 MILLAS",
+      "url": null,
       "categoria": "Destacados",
-      "pctMax": null,
-      "descuentos": [],
-      "vigencia": "Todos los días",
-      "tarjetas": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
-      "desc": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
+      "pctMax": 15,
+      "descuentos": [
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "17 de enero",
+      "tarjetas": "15% de ahorro en tu inscripción con tus tarjetas Scotiabank.",
+      "desc": "15% de ahorro en tu inscripción con tus tarjetas Scotiabank.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "BENEFICIOS INTERNACIONALES",
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/beneficios-internacionales?utm_source=web_organico&utm_medium=modulo-momentos&utm_campaign=tarjetas&utm_content=organico_modulo_momentos_beneficios",
+      "categoria": "Destacados",
+      "pctMax": 30,
+      "descuentos": [],
+      "vigencia": "Todos los días",
+      "tarjetas": "Tu tarjeta de crédito, no tiene fronteras",
+      "desc": "Tu tarjeta de crédito, no tiene fronteras",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "LA BIRRA",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "FOCACCIA",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "LA CORNICHE",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "SILVESTRE",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "PARADOR OLAF",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "COSTERO BEACH CLUB PARADOR 31 LA MANSA",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "ROSIE´S CAFÉ",
+      "url": null,
+      "categoria": "Cafeterías y Salones de té",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
       "cobranding": null
     },
     {
       "nombre": "IBER RESTAURANTES",
       "url": null,
-      "categoria": "Restaurantes",
+      "categoria": "Cafeterías y Salones de té",
       "pctMax": 25,
       "descuentos": [
         {
@@ -132,7 +325,7 @@
     {
       "nombre": "PASTRAMI",
       "url": null,
-      "categoria": "Restaurantes",
+      "categoria": "Cafeterías y Salones de té",
       "pctMax": 25,
       "descuentos": [
         {
@@ -159,7 +352,7 @@
     {
       "nombre": "ROCCO´S",
       "url": null,
-      "categoria": "Restaurantes",
+      "categoria": "Cafeterías y Salones de té",
       "pctMax": 25,
       "descuentos": [
         {
@@ -186,7 +379,7 @@
     {
       "nombre": "RINCÓN DEL ÁGUILA",
       "url": null,
-      "categoria": "Restaurantes",
+      "categoria": "Cafeterías y Salones de té",
       "pctMax": 25,
       "descuentos": [
         {
@@ -213,34 +406,7 @@
     {
       "nombre": "MONAS",
       "url": null,
-      "categoria": "Restaurantes",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "CLUB DE PESCA EN LA CORONILLA",
-      "url": null,
-      "categoria": "Restaurantes",
+      "categoria": "Cafeterías y Salones de té",
       "pctMax": 25,
       "descuentos": [
         {
@@ -387,6 +553,48 @@
       "cobranding": null
     },
     {
+      "nombre": "COMBUSTIBLE",
+      "url": null,
+      "categoria": "The Platinum Card Amex",
+      "pctMax": 10,
+      "descuentos": [
+        {
+          "pct": 10,
+          "texto": "10% de ahorro"
+        }
+      ],
+      "vigencia": "Jueves y Domingos",
+      "tarjetas": "10% de ahorro jueves y domingos, con tus tarjetas The Platinum Card. En carga de combustible.",
+      "desc": "10% de ahorro jueves y domingos, con tus tarjetas The Platinum Card. En carga de combustible.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Platinum"
+      ],
+      "cobranding": null
+    },
+    {
+      "nombre": "TELEPEAJE",
+      "url": null,
+      "categoria": "The Platinum Card Amex",
+      "pctMax": 50,
+      "descuentos": [
+        {
+          "pct": 50,
+          "texto": "50% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "The Platinum Card American Express (excl. ConnectMiles)",
+      "desc": "50% de ahorro todos los días en telepeajes. Tope $1.200/mes.",
+      "exclusivo": false,
+      "red": "Amex",
+      "niveles": [
+        "Platinum"
+      ],
+      "cobranding": null
+    },
+    {
       "nombre": "CINES 50%",
       "url": null,
       "categoria": "Cines",
@@ -505,6 +713,25 @@
         "Platinum",
         "Gold"
       ],
+      "cobranding": null
+    },
+    {
+      "nombre": "PEDIDOSYA MARKET Y FARMACIAS",
+      "url": null,
+      "categoria": "Farmacias",
+      "pctMax": 15,
+      "descuentos": [
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "15% de ahorro con tarjetas de crédito.",
+      "desc": "15% de ahorro con tarjetas de crédito.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
       "cobranding": null
     },
     {
@@ -954,16 +1181,16 @@
       "nombre": "LAIKA",
       "url": null,
       "categoria": "Mascotas",
-      "pctMax": 10,
+      "pctMax": 20,
       "descuentos": [
         {
-          "pct": 10,
-          "texto": "10% de ahorro"
+          "pct": 20,
+          "texto": "20% de ahorro"
         }
       ],
-      "vigencia": "Todos los días",
-      "tarjetas": "10% de ahorro con tus tarjetas de crédito en todos los productos.",
-      "desc": "10% de ahorro con tus tarjetas de crédito en todos los productos.",
+      "vigencia": "Del 15 al 20 de Diciembre",
+      "tarjetas": "20% de ahorro con tarjetas de Crédito Scotiabank.",
+      "desc": "20% de ahorro con tarjetas de Crédito Scotiabank.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
@@ -973,16 +1200,16 @@
       "nombre": "LAVAKAN",
       "url": null,
       "categoria": "Mascotas",
-      "pctMax": 15,
+      "pctMax": 25,
       "descuentos": [
         {
-          "pct": 15,
-          "texto": "15% de ahorro"
+          "pct": 25,
+          "texto": "25% de ahorro"
         }
       ],
-      "vigencia": "Todos los días",
-      "tarjetas": "15% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y débito Premium.",
-      "desc": "15% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y débito Premium.",
+      "vigencia": "Del 14 al 20 de diciembre",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Infinite, Platinum y Gold y débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Infinite, Platinum y Gold y débito Premium.",
       "exclusivo": false,
       "red": null,
       "niveles": [
@@ -1172,6 +1399,20 @@
       "cobranding": null
     },
     {
+      "nombre": "TIENDA INGLESA",
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Supermercados/tienda-inglesa",
+      "categoria": "Supermercados",
+      "pctMax": null,
+      "descuentos": [],
+      "vigencia": "Todos los días",
+      "tarjetas": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
+      "desc": "Disfrutá beneficios exclusivos con tus tarjetas Scotiabank.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
       "nombre": "PORTISUR",
       "url": null,
       "categoria": "Supermercados",
@@ -1254,6 +1495,34 @@
       "vigencia": "Todos los dias",
       "tarjetas": "10% de ahorro con tarjetas de débito",
       "desc": "10% de ahorro con tarjetas de débito",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "TRES CRUCES SHOPPING",
+      "url": null,
+      "categoria": "Shoppings",
+      "pctMax": null,
+      "descuentos": [],
+      "vigencia": "Todos los días",
+      "tarjetas": "Cada $1.500 en compras con tus tarjetas de crédito Scotiabank, + $650 te llevás una reposera plegable",
+      "desc": "Cada $1.500 en compras con tus tarjetas de crédito Scotiabank, + $650 te llevás una reposera plegable",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "MONTEVIDEO SHOPPING",
+      "url": null,
+      "categoria": "Shoppings",
+      "pctMax": null,
+      "descuentos": [],
+      "vigencia": "Todos los días",
+      "tarjetas": "Cada $2.000 en compras con tarjetas de crédito Scotiabank, podés llevarte regalos exclusivos para disfrutar este verano.",
+      "desc": "Cada $2.000 en compras con tarjetas de crédito Scotiabank, podés llevarte regalos exclusivos para disfrutar este verano.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
