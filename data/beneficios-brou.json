@@ -1,8 +1,8 @@
 {
   "fuente": "BROU",
   "url": "https://beneficios.brou.com.uy/beneficios",
-  "fecha": "2026-12-15",
-  "total": 97,
+  "fecha": "2026-12-18",
+  "total": 99,
   "beneficios": [
     {
       "nombre": "Banco Hipotecario del Uruguay",
@@ -37,6 +37,18 @@
       "tarjetas": "100% de descuento en tu segundo viaje del día con Cabify y Mastercard.",
       "vigencia": "Vigencia: 31/12/2026",
       "desc": "Del 1 al 31 de diciembre de 2026, realizá un viaje con Cabify que finalice entre las 7:00 y las 10:00 horas, abonando con tu tarjeta Mastercard, y recibí un voucher con un 100% de descuento para tu próximo viaje durante ese mismo día.",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Cabify - Fin de semana",
+      "pctMax": 100,
+      "url": "https://beneficios.brou.com.uy/ensenanza/cabify-fin-de-semana",
+      "tarjetas": "100% de descuento en tu próximo viaje con Cabify, con un tope de $650, pagando con BROU Mastercard.",
+      "vigencia": "Cabify - Fin de semana",
+      "desc": "Cabify - Fin de semana",
       "categoria": "ensenanza",
       "red": "Mastercard",
       "niveles": [],
@@ -900,6 +912,18 @@
       "niveles": [
         "Platinum"
       ],
+      "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Supermercados - Puntos Dobles",
+      "pctMax": 10,
+      "url": "https://beneficios.brou.com.uy/ensenanza/supermercados-puntos-dobles",
+      "tarjetas": "10% de descuento y Puntos Dobles en supermercados participantes con tus tarjetas de crédito BROU Recompensa.",
+      "vigencia": "Vigencia: 31/12/2026",
+      "desc": "Supermercados - Puntos Dobles",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
+      "niveles": [],
       "cobranding": "Recompensa"
     },
     {
