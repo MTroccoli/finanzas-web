@@ -1,7 +1,7 @@
 {
   "fuente": "scotiabank.com.uy",
-  "actualizado": "2026-12-15T09:34:26.547Z",
-  "total": 74,
+  "actualizado": "2026-12-18T17:28:45.435Z",
+  "total": 75,
   "beneficios": [
     {
       "nombre": "SOMBRILLAS",
@@ -97,17 +97,72 @@
       "cobranding": null
     },
     {
-      "nombre": "BENEFICIOS INTERNACIONALES",
-      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/beneficios-internacionales?utm_source=web_organico&utm_medium=modulo-momentos&utm_campaign=tarjetas&utm_content=organico_modulo_momentos_beneficios",
+      "nombre": "TU VERANO AMEX",
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Deportes/tu-verano-amex",
       "categoria": "Destacados",
-      "pctMax": 30,
-      "descuentos": [],
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        }
+      ],
       "vigencia": "Todos los días",
-      "tarjetas": "Tu tarjeta de crédito, no tiene fronteras",
-      "desc": "Tu tarjeta de crédito, no tiene fronteras",
+      "tarjetas": "25% off con todas las tarjetas American Express del mundo, en restaurantes seleccionados.",
+      "desc": "25% off con todas las tarjetas American Express del mundo, en restaurantes seleccionados.",
+      "exclusivo": false,
+      "red": "Amex",
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "IBER RESTAURANTES",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% y 15% de ahorro con tarjetas de crédito y débito en sus restaurantes, Punta Carretas Shopping, Mercado Agrícola y Punta Shopping.",
+      "desc": "25% y 15% de ahorro con tarjetas de crédito y débito en sus restaurantes, Punta Carretas Shopping, Mercado Agrícola y Punta Shopping.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "NAPOLEÓN",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        },
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Gold"
+      ],
       "cobranding": null
     },
     {
@@ -219,60 +274,6 @@
       "cobranding": null
     },
     {
-      "nombre": "PARADOR OLAF",
-      "url": null,
-      "categoria": "Restaurantes",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "COSTERO BEACH CLUB PARADOR 31 LA MANSA",
-      "url": null,
-      "categoria": "Restaurantes",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
       "nombre": "ROSIE´S CAFÉ",
       "url": null,
       "categoria": "Cafeterías y Salones de té",
@@ -297,29 +298,6 @@
         "Platinum",
         "Gold"
       ],
-      "cobranding": null
-    },
-    {
-      "nombre": "IBER RESTAURANTES",
-      "url": null,
-      "categoria": "Cafeterías y Salones de té",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% y 15% de ahorro con tarjetas de crédito y débito en sus restaurantes, Punta Carretas Shopping, Mercado Agrícola y Punta Shopping.",
-      "desc": "25% y 15% de ahorro con tarjetas de crédito y débito en sus restaurantes, Punta Carretas Shopping, Mercado Agrícola y Punta Shopping.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
       "cobranding": null
     },
     {
@@ -1399,6 +1377,20 @@
       "cobranding": null
     },
     {
+      "nombre": "PREPARÁ LA MESA DE NAVIDAD",
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Supermercados/prepara-la-mesa-para-navidad",
+      "categoria": "Supermercados",
+      "pctMax": null,
+      "descuentos": [],
+      "vigencia": "Del 14 al 24 de diciembre",
+      "tarjetas": "Solicitá tu Tarjeta Ver Beneficio Buscador Búsqueda por palabra o tema",
+      "desc": "Preparate para las fechas más lindas del año con Scotia. Encontrá todo para la cena en tus comercios favoritos.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
       "nombre": "TIENDA INGLESA",
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Supermercados/tienda-inglesa",
       "categoria": "Supermercados",
@@ -1542,6 +1534,20 @@
       "vigencia": "Todos los días",
       "tarjetas": "15% de ahorro con tarjetas de Crédito y Débito.",
       "desc": "15% de ahorro con tarjetas de Crédito y Débito.",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "BENEFICIOS INTERNACIONALES",
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/beneficios-internacionales?utm_source=web_organico&utm_medium=modulo-momentos&utm_campaign=tarjetas&utm_content=organico_modulo_momentos_beneficios",
+      "categoria": "Viajes",
+      "pctMax": 30,
+      "descuentos": [],
+      "vigencia": "Todos los días",
+      "tarjetas": "Tu tarjeta de crédito, no tiene fronteras",
+      "desc": "Tu tarjeta de crédito, no tiene fronteras",
       "exclusivo": false,
       "red": null,
       "niveles": [],
