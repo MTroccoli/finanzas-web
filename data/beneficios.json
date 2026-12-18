@@ -1,7 +1,7 @@
 {
   "fuente": "bbva.com.uy",
-  "actualizado": "2026-12-15T06:09:06.112Z",
-  "total": 290,
+  "actualizado": "2026-12-18T15:47:01.474Z",
+  "total": 289,
   "categorias": [
     "Gastronomía",
     "Moda",
@@ -19,6 +19,67 @@
     "Otros"
   ],
   "beneficios": [
+    {
+      "comercio": "Ferona",
+      "categoria": "Gastronomía",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Ferona.html",
+      "vigencia": "31 de Diciembre 2027",
+      "local": "Albatros y Las Toninas, La Juanita, Jose Ignacio",
+      "descuentos": [],
+      "pctMax": null,
+      "tope": "El descuento será de un 20% se aplicará punto de venta, el tope de devolución será de 4000 pesos uruguayos.",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "comercio": "Chelato",
+      "categoria": "Gastronomía",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Chelato.html",
+      "vigencia": "31 de Mayo 2027",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 30,
+          "tarjetas": "Tarjetas de Débito",
+          "texto": "30% Off con Tarjetas de Débito",
+          "isDebit": true,
+          "niveles": []
+        },
+        {
+          "pct": 30,
+          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "texto": "30% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "isDebit": false,
+          "niveles": [
+            "Oro",
+            "Clásica"
+          ]
+        },
+        {
+          "pct": 50,
+          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
+          "texto": "50% Off con Tarjetas de Crédito Platinum, Black e Infinite",
+          "isDebit": false,
+          "niveles": [
+            "Infinite",
+            "Platinum",
+            "Black"
+          ]
+        }
+      ],
+      "pctMax": 50,
+      "tope": null,
+      "red": null,
+      "niveles": [
+        "Oro",
+        "Clásica",
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": null
+    },
     {
       "comercio": "Araza",
       "categoria": "Gastronomía",
@@ -613,54 +674,6 @@
       "categoria": "Gastronomía",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Helados_Zero.html",
       "vigencia": "30 de noviembre 2027",
-      "local": null,
-      "descuentos": [
-        {
-          "pct": 30,
-          "tarjetas": "Tarjetas de Débito",
-          "texto": "30% Off con Tarjetas de Débito",
-          "isDebit": true,
-          "niveles": []
-        },
-        {
-          "pct": 30,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "texto": "30% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "isDebit": false,
-          "niveles": [
-            "Oro",
-            "Clásica"
-          ]
-        },
-        {
-          "pct": 50,
-          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
-          "texto": "50% Off con Tarjetas de Crédito Platinum, Black e Infinite",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black"
-          ]
-        }
-      ],
-      "pctMax": 50,
-      "tope": null,
-      "red": null,
-      "niveles": [
-        "Oro",
-        "Clásica",
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Chelato",
-      "categoria": "Gastronomía",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Chelato.html",
-      "vigencia": "30 de Noviembre 2027",
       "local": null,
       "descuentos": [
         {
@@ -1566,54 +1579,6 @@
       "categoria": "Gastronomía",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/La_Chingada.html",
       "vigencia": "30 de Setiembre 2027",
-      "local": null,
-      "descuentos": [
-        {
-          "pct": 20,
-          "tarjetas": "Tarjetas de Débito",
-          "texto": "20% Off con Tarjetas de Débito",
-          "isDebit": true,
-          "niveles": []
-        },
-        {
-          "pct": 20,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "isDebit": false,
-          "niveles": [
-            "Oro",
-            "Clásica"
-          ]
-        },
-        {
-          "pct": 30,
-          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
-          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black"
-          ]
-        }
-      ],
-      "pctMax": 30,
-      "tope": null,
-      "red": null,
-      "niveles": [
-        "Oro",
-        "Clásica",
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Cafeteria, Maldonado",
-      "categoria": "Gastronomía",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/A_Brillar_Cafe.html",
-      "vigencia": "31 de Diciembre 2026",
       "local": null,
       "descuentos": [
         {
@@ -3797,19 +3762,6 @@
       "cobranding": null
     },
     {
-      "comercio": "Ferona",
-      "categoria": "Gastronomía",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Ferona.html",
-      "vigencia": "31 de Diciembre 2027",
-      "local": "Albatros y Las Toninas, La Juanita, Jose Ignacio",
-      "descuentos": [],
-      "pctMax": null,
-      "tope": "El descuento será de un 20% se aplicará punto de venta, el tope de devolución será de 4000 pesos uruguayos.",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
       "comercio": "Dandy Beach",
       "categoria": "Gastronomía",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/dandy-beach.html",
@@ -3850,6 +3802,129 @@
         "Oro",
         "Clásica",
         "Infinite"
+      ],
+      "cobranding": null
+    },
+    {
+      "comercio": "Maliné",
+      "categoria": "Moda",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/maline.html",
+      "vigencia": "31 de Agosto 2027",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 20,
+          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "isDebit": false,
+          "niveles": [
+            "Oro",
+            "Clásica"
+          ]
+        },
+        {
+          "pct": 30,
+          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
+          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
+          "isDebit": false,
+          "niveles": [
+            "Infinite",
+            "Platinum",
+            "Black"
+          ]
+        }
+      ],
+      "pctMax": 30,
+      "tope": null,
+      "red": null,
+      "niveles": [
+        "Oro",
+        "Clásica",
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": null
+    },
+    {
+      "comercio": "Glassy Waves",
+      "categoria": "Moda",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/glassy-waves.html",
+      "vigencia": "24 de diciembre 2026",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 25,
+          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "texto": "25% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "isDebit": false,
+          "niveles": [
+            "Oro",
+            "Clásica"
+          ]
+        },
+        {
+          "pct": 35,
+          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
+          "texto": "35% Off con Tarjetas de Crédito Platinum, Black e Infinite",
+          "isDebit": false,
+          "niveles": [
+            "Infinite",
+            "Platinum",
+            "Black"
+          ]
+        }
+      ],
+      "pctMax": 35,
+      "tope": null,
+      "red": null,
+      "niveles": [
+        "Oro",
+        "Clásica",
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": null
+    },
+    {
+      "comercio": "Recicla",
+      "categoria": "Moda",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/Recicla.html",
+      "vigencia": "30 de Noviembre 2027",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 20,
+          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "isDebit": false,
+          "niveles": [
+            "Oro",
+            "Clásica"
+          ]
+        },
+        {
+          "pct": 30,
+          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
+          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
+          "isDebit": false,
+          "niveles": [
+            "Infinite",
+            "Platinum",
+            "Black"
+          ]
+        }
+      ],
+      "pctMax": 30,
+      "tope": null,
+      "red": null,
+      "niveles": [
+        "Oro",
+        "Clásica",
+        "Infinite",
+        "Platinum",
+        "Black"
       ],
       "cobranding": null
     },
@@ -3982,47 +4057,6 @@
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/TL_SPORT.html",
       "vigencia": "24 de diciembre 2026",
       "local": "Ellauri 350 Punta Carretas Shopping Nivel 1 Local 119, Punta Carretas",
-      "descuentos": [
-        {
-          "pct": 25,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "texto": "25% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "isDebit": false,
-          "niveles": [
-            "Oro",
-            "Clásica"
-          ]
-        },
-        {
-          "pct": 35,
-          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
-          "texto": "35% Off con Tarjetas de Crédito Platinum, Black e Infinite",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black"
-          ]
-        }
-      ],
-      "pctMax": 35,
-      "tope": "El descuento será de un 25%, se aplicará en el punto de venta, sin tope de devolución.",
-      "red": null,
-      "niveles": [
-        "Oro",
-        "Clásica",
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Glassy Waves",
-      "categoria": "Moda",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/glassy-waves.html",
-      "vigencia": "24 de diciembre 2026",
-      "local": null,
       "descuentos": [
         {
           "pct": 25,
@@ -4609,47 +4643,6 @@
       "cobranding": null
     },
     {
-      "comercio": "Recicla",
-      "categoria": "Moda",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/Recicla.html",
-      "vigencia": "30 de Noviembre 2027",
-      "local": null,
-      "descuentos": [
-        {
-          "pct": 20,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "isDebit": false,
-          "niveles": [
-            "Oro",
-            "Clásica"
-          ]
-        },
-        {
-          "pct": 30,
-          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
-          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black"
-          ]
-        }
-      ],
-      "pctMax": 30,
-      "tope": null,
-      "red": null,
-      "niveles": [
-        "Oro",
-        "Clásica",
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": null
-    },
-    {
       "comercio": "Grace",
       "categoria": "Moda",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/grace.html",
@@ -4983,47 +4976,6 @@
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/By_Vicky.html",
       "vigencia": "31 de Agosto 2027",
       "local": "Asamblea 554, San José de Mayo",
-      "descuentos": [
-        {
-          "pct": 20,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "isDebit": false,
-          "niveles": [
-            "Oro",
-            "Clásica"
-          ]
-        },
-        {
-          "pct": 30,
-          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
-          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black"
-          ]
-        }
-      ],
-      "pctMax": 30,
-      "tope": null,
-      "red": null,
-      "niveles": [
-        "Oro",
-        "Clásica",
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Maliné",
-      "categoria": "Moda",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/maline.html",
-      "vigencia": "31 de Agosto 2027",
-      "local": null,
       "descuentos": [
         {
           "pct": 20,
@@ -5492,10 +5444,51 @@
       "cobranding": null
     },
     {
+      "comercio": "Mundo Didáctico",
+      "categoria": "Mundo Infantil",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Mundo-Didactico.html",
+      "vigencia": "31 de Diciembre de 2027",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 20,
+          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "isDebit": false,
+          "niveles": [
+            "Oro",
+            "Clásica"
+          ]
+        },
+        {
+          "pct": 30,
+          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
+          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
+          "isDebit": false,
+          "niveles": [
+            "Infinite",
+            "Platinum",
+            "Black"
+          ]
+        }
+      ],
+      "pctMax": 30,
+      "tope": null,
+      "red": null,
+      "niveles": [
+        "Oro",
+        "Clásica",
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": null
+    },
+    {
       "comercio": "Rumba",
       "categoria": "Mundo Infantil",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Rumba.html",
-      "vigencia": "31 de Diciembre 2026",
+      "vigencia": "31 de Diciembre 2027",
       "local": null,
       "descuentos": [
         {
@@ -5579,47 +5572,6 @@
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/tijuana.html",
       "vigencia": "30 de abril de 2027",
       "local": "21 de setiembre 2780, Punta Carretas",
-      "descuentos": [
-        {
-          "pct": 20,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "isDebit": false,
-          "niveles": [
-            "Oro",
-            "Clásica"
-          ]
-        },
-        {
-          "pct": 30,
-          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
-          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black"
-          ]
-        }
-      ],
-      "pctMax": 30,
-      "tope": null,
-      "red": null,
-      "niveles": [
-        "Oro",
-        "Clásica",
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Mundo Didáctico",
-      "categoria": "Mundo Infantil",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Mundo-Didactico.html",
-      "vigencia": "31 de Diciembre de 2026",
-      "local": null,
       "descuentos": [
         {
           "pct": 20,
@@ -5943,6 +5895,125 @@
       "cobranding": null
     },
     {
+      "comercio": "Nacional - Descuento en abonos de básquetbol",
+      "categoria": "Vida Activa",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-Abono.html",
+      "vigencia": "31 de diciembre de 2027",
+      "local": null,
+      "descuentos": [],
+      "pctMax": null,
+      "tope": null,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "comercio": "Peñarol - Entradas de Campeonato Uruguayo",
+      "categoria": "Vida Activa",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/entradas-penarol.html",
+      "vigencia": "31 de Diciembre 2027",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 10,
+          "tarjetas": "Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
+          "texto": "10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
+          "isDebit": false,
+          "niveles": [
+            "Platinum",
+            "Oro"
+          ]
+        }
+      ],
+      "pctMax": 10,
+      "tope": null,
+      "red": null,
+      "niveles": [
+        "Platinum",
+        "Oro"
+      ],
+      "cobranding": null
+    },
+    {
+      "comercio": "Peñarol Butaca",
+      "categoria": "Vida Activa",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/penarol-butaca.html",
+      "vigencia": "31 de diciembre 2027",
+      "local": null,
+      "descuentos": [],
+      "pctMax": null,
+      "tope": null,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "comercio": "Nacional - Descuento en cuota de socio y compra/renovación de butacas",
+      "categoria": "Vida Activa",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-cuota-y-butaca.html",
+      "vigencia": "31 de Diciembre 2027",
+      "local": null,
+      "descuentos": [],
+      "pctMax": null,
+      "tope": "El 10% adicional para socios se aplicará en el punto de venta sin tope de devolución.",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "comercio": "Tienda Oficial Club Nacional de Football",
+      "categoria": "Vida Activa",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-indumentaria.html",
+      "vigencia": "31 de diciembre 2027",
+      "local": "Estadio Gran Parque Central: Casa del Hincha, Tribuna José María Delgado, La Blanqueada, Montevideo",
+      "descuentos": [],
+      "pctMax": null,
+      "tope": null,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "comercio": "Tienda Oficial Peñarol",
+      "categoria": "Vida Activa",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/tienda-oficial-penarol.html",
+      "vigencia": "31 de Diciembre 2027",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 10,
+          "tarjetas": "Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
+          "texto": "10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
+          "isDebit": false,
+          "niveles": [
+            "Platinum",
+            "Oro"
+          ]
+        }
+      ],
+      "pctMax": 10,
+      "tope": null,
+      "red": null,
+      "niveles": [
+        "Platinum",
+        "Oro"
+      ],
+      "cobranding": null
+    },
+    {
+      "comercio": "Peñarol - Descuento en la cuota de socio, abonos de básquetbol y estacionamiento",
+      "categoria": "Vida Activa",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/penarol-cuota.html",
+      "vigencia": "31 de Diciembre 2027",
+      "local": null,
+      "descuentos": [],
+      "pctMax": null,
+      "tope": "El tope de devolución será compartido para cuota social, abonos de básquet y estacionamiento, siendo de $1.500 para Tarjetas Internacionales, $2.000 para Tarjetas Oro y $2.500 para Tarjetas Platinum.",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
       "comercio": "Auge Deportes",
       "categoria": "Vida Activa",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/auge-deportes.html",
@@ -6058,33 +6129,6 @@
       "cobranding": null
     },
     {
-      "comercio": "Tienda Oficial Peñarol",
-      "categoria": "Vida Activa",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/tienda-oficial-penarol.html",
-      "vigencia": "31 de Diciembre 2026",
-      "local": null,
-      "descuentos": [
-        {
-          "pct": 10,
-          "tarjetas": "Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
-          "texto": "10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
-          "isDebit": false,
-          "niveles": [
-            "Platinum",
-            "Oro"
-          ]
-        }
-      ],
-      "pctMax": 10,
-      "tope": null,
-      "red": null,
-      "niveles": [
-        "Platinum",
-        "Oro"
-      ],
-      "cobranding": null
-    },
-    {
       "comercio": "NORTHFIELD",
       "categoria": "Vida Activa",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/NORTHFIELD.html",
@@ -6164,46 +6208,6 @@
         "Platinum",
         "Black"
       ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Peñarol - Entradas de Campeonato Uruguayo",
-      "categoria": "Vida Activa",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/entradas-penarol.html",
-      "vigencia": "31 de Diciembre 2026",
-      "local": null,
-      "descuentos": [
-        {
-          "pct": 10,
-          "tarjetas": "Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
-          "texto": "10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol",
-          "isDebit": false,
-          "niveles": [
-            "Platinum",
-            "Oro"
-          ]
-        }
-      ],
-      "pctMax": 10,
-      "tope": null,
-      "red": null,
-      "niveles": [
-        "Platinum",
-        "Oro"
-      ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Tienda Oficial Club Nacional de Football",
-      "categoria": "Vida Activa",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-indumentaria.html",
-      "vigencia": "31 de diciembre 2026",
-      "local": "Estadio Gran Parque Central: Casa del Hincha, Tribuna José María Delgado, La Blanqueada, Montevideo",
-      "descuentos": [],
-      "pctMax": null,
-      "tope": null,
-      "red": null,
-      "niveles": [],
       "cobranding": null
     },
     {
@@ -6324,58 +6328,6 @@
         "Platinum",
         "Black"
       ],
-      "cobranding": null
-    },
-    {
-      "comercio": "Nacional - Descuento en abonos de básquetbol",
-      "categoria": "Vida Activa",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-Abono.html",
-      "vigencia": "31 de diciembre de 2026",
-      "local": null,
-      "descuentos": [],
-      "pctMax": null,
-      "tope": null,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "comercio": "Peñarol Butaca",
-      "categoria": "Vida Activa",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/penarol-butaca.html",
-      "vigencia": "31 de diciembre 2026",
-      "local": null,
-      "descuentos": [],
-      "pctMax": null,
-      "tope": null,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "comercio": "Nacional - Descuento en cuota de socio y compra/renovación de butacas",
-      "categoria": "Vida Activa",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-cuota-y-butaca.html",
-      "vigencia": "31 de Diciembre 2026",
-      "local": null,
-      "descuentos": [],
-      "pctMax": null,
-      "tope": "El 10% adicional para socios se aplicará en el punto de venta sin tope de devolución.",
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "comercio": "Peñarol - Descuento en la cuota de socio, abonos de básquetbol y estacionamiento",
-      "categoria": "Vida Activa",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/penarol-cuota.html",
-      "vigencia": "31 de Diciembre 2026",
-      "local": null,
-      "descuentos": [],
-      "pctMax": null,
-      "tope": "El tope de devolución será compartido para cuota social, abonos de básquet y estacionamiento, siendo de $1.500 para Tarjetas Internacionales, $2.000 para Tarjetas Oro y $2.500 para Tarjetas Platinum.",
-      "red": null,
-      "niveles": [],
       "cobranding": null
     },
     {
@@ -7559,10 +7511,58 @@
       "cobranding": null
     },
     {
+      "comercio": "Farmacity",
+      "categoria": "Cuidado Personal",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/Farmacity.html",
+      "vigencia": "30 de Junio 2027",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 20,
+          "tarjetas": "Tarjetas de Débito",
+          "texto": "20% Off con Tarjetas de Débito",
+          "isDebit": true,
+          "niveles": []
+        },
+        {
+          "pct": 20,
+          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
+          "isDebit": false,
+          "niveles": [
+            "Oro",
+            "Clásica"
+          ]
+        },
+        {
+          "pct": 30,
+          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
+          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
+          "isDebit": false,
+          "niveles": [
+            "Infinite",
+            "Platinum",
+            "Black"
+          ]
+        }
+      ],
+      "pctMax": 30,
+      "tope": "El descuento será de un 20%, se aplicará en el punto de venta, sin tope de devolución.",
+      "red": null,
+      "niveles": [
+        "Oro",
+        "Clásica",
+        "Infinite",
+        "Platinum",
+        "Black"
+      ],
+      "cobranding": null
+    },
+    {
       "comercio": "Farmacia del Parque y Brisan",
       "categoria": "Cuidado Personal",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-del-parque.html",
-      "vigencia": "31 de Diciembre 2026",
+      "vigencia": "31 de Diciembre 2027",
       "local": null,
       "descuentos": [],
       "pctMax": null,
@@ -7971,54 +7971,6 @@
       "tope": null,
       "red": null,
       "niveles": [],
-      "cobranding": null
-    },
-    {
-      "comercio": "Farmacity",
-      "categoria": "Cuidado Personal",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/Farmacity.html",
-      "vigencia": "30 de Junio 2027",
-      "local": null,
-      "descuentos": [
-        {
-          "pct": 20,
-          "tarjetas": "Tarjetas de Débito",
-          "texto": "20% Off con Tarjetas de Débito",
-          "isDebit": true,
-          "niveles": []
-        },
-        {
-          "pct": 20,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "texto": "20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas",
-          "isDebit": false,
-          "niveles": [
-            "Oro",
-            "Clásica"
-          ]
-        },
-        {
-          "pct": 30,
-          "tarjetas": "Tarjetas de Crédito Platinum, Black e Infinite",
-          "texto": "30% Off con Tarjetas de Crédito Platinum, Black e Infinite",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black"
-          ]
-        }
-      ],
-      "pctMax": 30,
-      "tope": "El descuento será de un 20%, se aplicará en el punto de venta, sin tope de devolución.",
-      "red": null,
-      "niveles": [
-        "Oro",
-        "Clásica",
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
       "cobranding": null
     },
     {
@@ -9544,39 +9496,6 @@
       "cobranding": null
     },
     {
-      "comercio": "Xiaomi Uruguay",
-      "categoria": "Tecnología",
-      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/tecnologia/xiaomi.html",
-      "vigencia": "24 de diciembre de 2026",
-      "local": null,
-      "descuentos": [
-        {
-          "pct": 15,
-          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes, Corporativas, Infinite, Platinum y Black",
-          "texto": "15% Off con Tarjetas de Crédito Internacional, Oro, Pymes, Corporativas, Infinite, Platinum y Black",
-          "isDebit": false,
-          "niveles": [
-            "Infinite",
-            "Platinum",
-            "Black",
-            "Oro",
-            "Clásica"
-          ]
-        }
-      ],
-      "pctMax": 15,
-      "tope": "El descuento será de un 15%, se aplicará en el punto de venta, sin tope de devolución.",
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Black",
-        "Oro",
-        "Clásica"
-      ],
-      "cobranding": null
-    },
-    {
       "comercio": "Zona Tecno",
       "categoria": "Tecnología",
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/tecnologia/zona-Tecno.html",
@@ -9599,6 +9518,39 @@
       ],
       "pctMax": 15,
       "tope": null,
+      "red": null,
+      "niveles": [
+        "Infinite",
+        "Platinum",
+        "Black",
+        "Oro",
+        "Clásica"
+      ],
+      "cobranding": null
+    },
+    {
+      "comercio": "Xiaomi Uruguay",
+      "categoria": "Tecnología",
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/tecnologia/xiaomi.html",
+      "vigencia": "24 de diciembre de 2026",
+      "local": null,
+      "descuentos": [
+        {
+          "pct": 15,
+          "tarjetas": "Tarjetas de Crédito Internacional, Oro, Pymes, Corporativas, Infinite, Platinum y Black",
+          "texto": "15% Off con Tarjetas de Crédito Internacional, Oro, Pymes, Corporativas, Infinite, Platinum y Black",
+          "isDebit": false,
+          "niveles": [
+            "Infinite",
+            "Platinum",
+            "Black",
+            "Oro",
+            "Clásica"
+          ]
+        }
+      ],
+      "pctMax": 15,
+      "tope": "El descuento será de un 15%, se aplicará en el punto de venta, sin tope de devolución.",
       "red": null,
       "niveles": [
         "Infinite",
