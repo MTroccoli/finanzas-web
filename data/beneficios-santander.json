@@ -1,6 +1,6 @@
 {
   "fuente": "santander.com.uy",
-  "actualizado": "2026-12-15T07:50:19.973Z",
+  "actualizado": "2026-12-18T16:33:18.935Z",
   "total": 324,
   "beneficios": [
     {
@@ -3031,45 +3031,45 @@
       "cobranding": null
     },
     {
-      "nombre": "Autoría Café",
+      "nombre": "Error 503",
       "url": "https://www.santander.com.uy/beneficios/autoria-cafe",
       "pctMax": 25,
       "vigencia": null,
-      "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
-      "desc": "• Los descuentos aplican a las tarjetas de CRÉDITO y DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de",
+      "tarjetas": null,
+      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Azu",
+      "nombre": "Error 503",
       "url": "https://www.santander.com.uy/beneficios/azu",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "El descuento se efectúa en el punto de venta únicamente en el local de Kul Store.",
+      "tarjetas": null,
+      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Brownie",
+      "nombre": "Error 503",
       "url": "https://www.santander.com.uy/beneficios/brownie",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "El descuento se efectúa en el punto de venta.",
+      "tarjetas": null,
+      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "By Pass Padel",
+      "nombre": "Error 503",
       "url": "https://www.santander.com.uy/beneficios/pass-padel",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "El descuento se efectúa en el punto de venta.",
+      "tarjetas": null,
+      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
       "red": null,
       "niveles": [],
       "cobranding": null
