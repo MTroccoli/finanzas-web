@@ -1,7 +1,7 @@
 {
   "fuente": "itau.com.uy",
-  "actualizado": "2026-12-15T08:22:13.794Z",
-  "total": 24,
+  "actualizado": "2026-12-18T16:39:13.187Z",
+  "total": 20,
   "beneficios": [
     {
       "nombre": "Verano 2027",
@@ -92,24 +92,6 @@
       "cobranding": null
     },
     {
-      "nombre": "Birkenstock",
-      "url": null,
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25%"
-        }
-      ],
-      "vigencia": null,
-      "tarjetas": null,
-      "desc": "25% y 15% menos en Birkenstock",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
       "nombre": "Grill Store",
       "url": null,
       "pctMax": 15,
@@ -122,24 +104,6 @@
       "vigencia": null,
       "tarjetas": null,
       "desc": "15% menos en Grill Store",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "Natuzzi",
-      "url": null,
-      "pctMax": 15,
-      "descuentos": [
-        {
-          "pct": 15,
-          "texto": "15%"
-        }
-      ],
-      "vigencia": null,
-      "tarjetas": null,
-      "desc": "15% menos en Natuzzi",
       "exclusivo": false,
       "red": null,
       "niveles": [],
@@ -244,19 +208,6 @@
       "cobranding": null
     },
     {
-      "nombre": "estaciones Disa",
-      "url": null,
-      "pctMax": null,
-      "descuentos": [],
-      "vigencia": null,
-      "tarjetas": null,
-      "desc": "Millasx3 en estaciones Disa",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
       "nombre": "Infonegocios",
       "url": null,
       "pctMax": 25,
@@ -287,24 +238,6 @@
       "vigencia": null,
       "tarjetas": null,
       "desc": "25% menos en PuntoColor",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "Soho con todas las tarjetas",
-      "url": null,
-      "pctMax": 15,
-      "descuentos": [
-        {
-          "pct": 15,
-          "texto": "15%"
-        }
-      ],
-      "vigencia": null,
-      "tarjetas": "15% menos en Soho con todas las tarjetas ver más",
-      "desc": "15% menos en Soho con todas las tarjetas",
       "exclusivo": false,
       "red": null,
       "niveles": [],
