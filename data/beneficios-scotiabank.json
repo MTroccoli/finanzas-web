@@ -1,7 +1,7 @@
 {
   "fuente": "scotiabank.com.uy",
-  "actualizado": "2026-12-18T17:28:45.435Z",
-  "total": 75,
+  "actualizado": "2026-12-21T20:53:13.803Z",
+  "total": 74,
   "beneficios": [
     {
       "nombre": "SOMBRILLAS",
@@ -1159,16 +1159,16 @@
       "nombre": "LAIKA",
       "url": null,
       "categoria": "Mascotas",
-      "pctMax": 20,
+      "pctMax": 10,
       "descuentos": [
         {
-          "pct": 20,
-          "texto": "20% de ahorro"
+          "pct": 10,
+          "texto": "10% de ahorro"
         }
       ],
-      "vigencia": "Del 15 al 20 de Diciembre",
-      "tarjetas": "20% de ahorro con tarjetas de Crédito Scotiabank.",
-      "desc": "20% de ahorro con tarjetas de Crédito Scotiabank.",
+      "vigencia": "Todos los días",
+      "tarjetas": "10% de ahorro con tus tarjetas de crédito en todos los productos.",
+      "desc": "10% de ahorro con tus tarjetas de crédito en todos los productos.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
@@ -1178,16 +1178,16 @@
       "nombre": "LAVAKAN",
       "url": null,
       "categoria": "Mascotas",
-      "pctMax": 25,
+      "pctMax": 15,
       "descuentos": [
         {
-          "pct": 25,
-          "texto": "25% de ahorro"
+          "pct": 15,
+          "texto": "15% de ahorro"
         }
       ],
-      "vigencia": "Del 14 al 20 de diciembre",
-      "tarjetas": "25% de ahorro con tarjetas de Crédito Infinite, Platinum y Gold y débito Premium.",
-      "desc": "25% de ahorro con tarjetas de Crédito Infinite, Platinum y Gold y débito Premium.",
+      "vigencia": "Todos los días",
+      "tarjetas": "15% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y débito Premium.",
+      "desc": "15% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y débito Premium.",
       "exclusivo": false,
       "red": null,
       "niveles": [
@@ -1421,29 +1421,6 @@
       "exclusivo": false,
       "red": null,
       "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "BUENOS DÍAS PARA AHORRAR",
-      "url": null,
-      "categoria": "Supermercados",
-      "pctMax": 15,
-      "descuentos": [
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "De lunes a viernes",
-      "tarjetas": "15% de ahorro con tarjetas CLUB CARD Visa Infinite, Visa Platinum, Amex Gold y débito Premium",
-      "desc": "15% de ahorro con tarjetas CLUB CARD Visa Infinite, Visa Platinum, Amex Gold y débito Premium",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
       "cobranding": null
     },
     {
