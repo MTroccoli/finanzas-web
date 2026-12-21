@@ -1,6 +1,6 @@
 {
   "fuente": "santander.com.uy",
-  "actualizado": "2026-12-18T16:33:18.935Z",
+  "actualizado": "2026-12-21T20:09:03.437Z",
   "total": 324,
   "beneficios": [
     {
@@ -534,34 +534,34 @@
       "cobranding": null
     },
     {
-      "nombre": "Mis Petates",
+      "nombre": "Error 503",
       "url": "https://www.santander.com.uy/beneficios/mis-petates",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "El descuento se efectúa en el punto de venta.",
+      "tarjetas": null,
+      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Columbia",
+      "nombre": "Error 503",
       "url": "https://www.santander.com.uy/beneficios/columbia",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": "Tarjetas de crédito",
-      "desc": "Equípate para todo tipo de aventuras con productos Columbia y dedícate a disfrutar sin importar el clima.",
+      "tarjetas": null,
+      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Late",
+      "nombre": "Error 503",
       "url": "https://www.santander.com.uy/beneficios/late",
       "pctMax": 25,
       "vigencia": null,
-      "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
-      "desc": "• Los descuentos aplican a las tarjetas de CRÉDITO y DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de",
+      "tarjetas": null,
+      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
       "red": null,
       "niveles": [],
       "cobranding": null
@@ -3031,45 +3031,45 @@
       "cobranding": null
     },
     {
-      "nombre": "Error 503",
+      "nombre": "Autoría Café",
       "url": "https://www.santander.com.uy/beneficios/autoria-cafe",
       "pctMax": 25,
       "vigencia": null,
-      "tarjetas": null,
-      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
+      "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
+      "desc": "• Los descuentos aplican a las tarjetas de CRÉDITO y DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Error 503",
+      "nombre": "Azu",
       "url": "https://www.santander.com.uy/beneficios/azu",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": null,
-      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
+      "tarjetas": "Tarjetas de crédito",
+      "desc": "El descuento se efectúa en el punto de venta únicamente en el local de Kul Store.",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Error 503",
+      "nombre": "Brownie",
       "url": "https://www.santander.com.uy/beneficios/brownie",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": null,
-      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
+      "tarjetas": "Tarjetas de crédito",
+      "desc": "El descuento se efectúa en el punto de venta.",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Error 503",
+      "nombre": "By Pass Padel",
       "url": "https://www.santander.com.uy/beneficios/pass-padel",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": null,
-      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
+      "tarjetas": "Tarjetas de crédito",
+      "desc": "El descuento se efectúa en el punto de venta.",
       "red": null,
       "niveles": [],
       "cobranding": null
