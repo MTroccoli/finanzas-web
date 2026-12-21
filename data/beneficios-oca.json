@@ -1,6 +1,6 @@
 {
   "fuente": "OCA",
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "beneficios": [
     {
       "nombre": "Coca Cola",
@@ -31,6 +31,21 @@
       "cobranding": null
     },
     {
+      "nombre": "Macromercado Blue",
+      "corto": "Macromercado Blue",
+      "pctMax": null,
+      "url": "https://ocablue.uy/beneficio-ampliado.html?name=macromercado-blue&id=bltd4e84ce5b68b3fb2",
+      "categoria": "supermercado",
+      "tarjetas": "Abrir cuenta gratis",
+      "vigencia": null,
+      "desc": null,
+      "red": "OCA",
+      "niveles": [
+        "Blue"
+      ],
+      "cobranding": null
+    },
+    {
       "nombre": "Movie Blue",
       "corto": "Movie Blue",
       "pctMax": null,
@@ -51,21 +66,6 @@
       "pctMax": null,
       "url": "https://ocablue.uy/beneficio-ampliado.html?name=cines-del-este-blue&id=blt38f5372c9666be8b",
       "categoria": "Entretenimiento",
-      "tarjetas": "Abrir cuenta gratis",
-      "vigencia": null,
-      "desc": null,
-      "red": "OCA",
-      "niveles": [
-        "Blue"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "Macromercado Blue",
-      "corto": "Macromercado Blue",
-      "pctMax": null,
-      "url": "https://ocablue.uy/beneficio-ampliado.html?name=macromercado-blue&id=bltd4e84ce5b68b3fb2",
-      "categoria": "supermercado",
       "tarjetas": "Abrir cuenta gratis",
       "vigencia": null,
       "desc": null,
