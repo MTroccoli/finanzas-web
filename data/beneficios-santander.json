@@ -1,6 +1,6 @@
 {
   "fuente": "santander.com.uy",
-  "actualizado": "2026-12-21T20:09:03.437Z",
+  "actualizado": "2026-12-25T17:30:48.735Z",
   "total": 324,
   "beneficios": [
     {
@@ -534,34 +534,34 @@
       "cobranding": null
     },
     {
-      "nombre": "Error 503",
+      "nombre": "Mis Petates",
       "url": "https://www.santander.com.uy/beneficios/mis-petates",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": null,
-      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
+      "tarjetas": "Tarjetas de crédito",
+      "desc": "El descuento se efectúa en el punto de venta.",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Error 503",
+      "nombre": "Columbia",
       "url": "https://www.santander.com.uy/beneficios/columbia",
       "pctMax": 15,
       "vigencia": null,
-      "tarjetas": null,
-      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
+      "tarjetas": "Tarjetas de crédito",
+      "desc": "Equípate para todo tipo de aventuras con productos Columbia y dedícate a disfrutar sin importar el clima.",
       "red": null,
       "niveles": [],
       "cobranding": null
     },
     {
-      "nombre": "Error 503",
+      "nombre": "Late",
       "url": "https://www.santander.com.uy/beneficios/late",
       "pctMax": 25,
       "vigencia": null,
-      "tarjetas": null,
-      "desc": "Estamos trabajando en el sitio para mejorar tu experiencia",
+      "tarjetas": "• Tope de Devolución mensual (por cliente, por tipo de tarjeta -crédito y débito- y por restaurante):",
+      "desc": "• Los descuentos aplican a las tarjetas de CRÉDITO y DEBITO emitidas por Banco Santander S.A. (Uruguay), con excepción de la tarjeta débito incluida dentro del paquete Cuenta Nómina Básica (art. 10 de",
       "red": null,
       "niveles": [],
       "cobranding": null
@@ -1491,12 +1491,12 @@
       "cobranding": null
     },
     {
-      "nombre": "Clínica Presage",
+      "nombre": "Clínica Présage",
       "url": "https://www.santander.com.uy/beneficios/clinica-presage",
       "pctMax": null,
       "vigencia": null,
       "tarjetas": "Tarjetas de crédito",
-      "desc": "Clínica Présage es un centro médico estético en Montevideo que ofrece tratamientos corporales, faciales y capilares. Los tratamientos se personalizan para adaptarse a los objetivos de cada paciente.",
+      "desc": "Clínica Présage es un centro médico estético en Montevideo que ofrece tratamientos corporales, faciales y capilares. Los tratamientos se personalizan para adaptarse a los objetivos de cada paciente. C",
       "red": null,
       "niveles": [],
       "cobranding": null
