@@ -1,6 +1,6 @@
 {
   "fuente": "scotiabank.com.uy",
-  "actualizado": "2026-12-21T20:53:13.803Z",
+  "actualizado": "2026-12-25T18:24:29.249Z",
   "total": 74,
   "beneficios": [
     {
@@ -67,12 +67,11 @@
         }
       ],
       "vigencia": "9 de enero",
-      "tarjetas": "15% de ahorro con tarjetas de crédito Infinite y The Platinum Card American Express.",
+      "tarjetas": "15% de ahorro con The Platinum Card American Express.",
       "desc": "Viví el Concierto de la Sierra junto a Gustavo Casenave.",
       "exclusivo": false,
       "red": "Amex",
       "niveles": [
-        "Infinite",
         "Platinum"
       ],
       "cobranding": null
@@ -166,6 +165,31 @@
       "cobranding": null
     },
     {
+      "nombre": "VISA INFINITE SCOTIA",
+      "url": null,
+      "categoria": "Restaurantes",
+      "pctMax": 30,
+      "descuentos": [
+        {
+          "pct": 30,
+          "texto": "30% de ahorro"
+        },
+        {
+          "pct": 25,
+          "texto": "25% de ahorro"
+        }
+      ],
+      "vigencia": "Viernes, Sábados y Domingos",
+      "tarjetas": "30% Off en todos los restaurantes de Uruguay pagando con Visa Infinite de Scotia desde tu celular.",
+      "desc": "30% Off en todos los restaurantes de Uruguay pagando con Visa Infinite de Scotia desde tu celular.",
+      "exclusivo": false,
+      "red": "Visa",
+      "niveles": [
+        "Infinite"
+      ],
+      "cobranding": null
+    },
+    {
       "nombre": "LA BIRRA",
       "url": null,
       "categoria": "Restaurantes",
@@ -221,33 +245,6 @@
     },
     {
       "nombre": "LA CORNICHE",
-      "url": null,
-      "categoria": "Restaurantes",
-      "pctMax": 25,
-      "descuentos": [
-        {
-          "pct": 25,
-          "texto": "25% de ahorro"
-        },
-        {
-          "pct": 15,
-          "texto": "15% de ahorro"
-        }
-      ],
-      "vigencia": "Todos los días",
-      "tarjetas": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "desc": "25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Gold"
-      ],
-      "cobranding": null
-    },
-    {
-      "nombre": "SILVESTRE",
       "url": null,
       "categoria": "Restaurantes",
       "pctMax": 25,
@@ -850,6 +847,25 @@
       "cobranding": null
     },
     {
+      "nombre": "KOLHER",
+      "url": null,
+      "categoria": "Hogar",
+      "pctMax": 15,
+      "descuentos": [
+        {
+          "pct": 15,
+          "texto": "15% de ahorro"
+        }
+      ],
+      "vigencia": "Todos los días",
+      "tarjetas": "15% de ahorro con tarjetas de crédito, 12 cuotas sin recargo en pesos y dólares",
+      "desc": "15% de ahorro con tarjetas de crédito, 12 cuotas sin recargo en pesos y dólares",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
       "nombre": "SHERWIN WILLIAMS",
       "url": null,
       "categoria": "Hogar",
@@ -1371,20 +1387,6 @@
       "vigencia": "Todos los días",
       "tarjetas": "15% de ahorro con tarjetas de crédito.",
       "desc": "15% de ahorro con tarjetas de crédito.",
-      "exclusivo": false,
-      "red": null,
-      "niveles": [],
-      "cobranding": null
-    },
-    {
-      "nombre": "PREPARÁ LA MESA DE NAVIDAD",
-      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/Supermercados/prepara-la-mesa-para-navidad",
-      "categoria": "Supermercados",
-      "pctMax": null,
-      "descuentos": [],
-      "vigencia": "Del 14 al 24 de diciembre",
-      "tarjetas": "Solicitá tu Tarjeta Ver Beneficio Buscador Búsqueda por palabra o tema",
-      "desc": "Preparate para las fechas más lindas del año con Scotia. Encontrá todo para la cena en tus comercios favoritos.",
       "exclusivo": false,
       "red": null,
       "niveles": [],
