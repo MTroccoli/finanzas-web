@@ -1,8 +1,8 @@
 {
   "fuente": "BROU",
   "url": "https://beneficios.brou.com.uy/beneficios",
-  "fecha": "2026-12-21",
-  "total": 99,
+  "fecha": "2026-12-25",
+  "total": 101,
   "beneficios": [
     {
       "nombre": "Banco Hipotecario del Uruguay",
@@ -159,6 +159,18 @@
       "cobranding": "Recompensa"
     },
     {
+      "nombre": "Docusign",
+      "pctMax": 30,
+      "url": "https://beneficios.brou.com.uy/ensenanza/docusign",
+      "tarjetas": "Digitalizá la gestión de documentos y contratos de tu empresa. Accedé a hasta un 30% de descuento en los planes anuales de Docusign con tu tarjeta de crédito BROU PYME Mastercard.",
+      "vigencia": "Vigencia: 31/03/2028",
+      "desc": "Hasta 30% de descuento en planes anuales de Docusign.",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
+      "niveles": [],
+      "cobranding": null
+    },
+    {
       "nombre": "Cabify",
       "pctMax": 30,
       "url": "https://beneficios.brou.com.uy/ensenanza/cabify",
@@ -168,23 +180,6 @@
       "categoria": "ensenanza",
       "red": null,
       "niveles": [],
-      "cobranding": "Recompensa"
-    },
-    {
-      "nombre": "Semana BROU en CUATROASES",
-      "pctMax": 25,
-      "url": "https://beneficios.brou.com.uy/PYMES-BENEFICIO/semana-brou-en-cuatroases",
-      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum, Infinite, Internacional y Oro y BROU Recompensa Mastercard Platinum, Internacional, Oro y Black.",
-      "vigencia": "Semana BROU en CUATROASES",
-      "desc": "Semana BROU en CUATROASES",
-      "categoria": "PYMES-BENEFICIO",
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Black",
-        "Gold"
-      ],
       "cobranding": "Recompensa"
     },
     {
@@ -280,22 +275,6 @@
       "cobranding": "Recompensa"
     },
     {
-      "nombre": "Universo Binario",
-      "pctMax": 25,
-      "url": "https://beneficios.brou.com.uy/ensenanza/semana-brou-universo-binario",
-      "tarjetas": "25% de descuento con tarjetas de crédito BROU VISA Platinum e Infinite y BROU Recompensa Mastercard Platinum y Black.",
-      "vigencia": "Vigencia: 24/12/2026",
-      "desc": "Hasta 25% de descuento en Universo Binario con tarjetas BROU.",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [
-        "Infinite",
-        "Platinum",
-        "Black"
-      ],
-      "cobranding": "Recompensa"
-    },
-    {
       "nombre": "Óptica Mataró",
       "pctMax": 25,
       "url": "https://beneficios.brou.com.uy/salud-estetica/OpticaMataro",
@@ -384,8 +363,8 @@
       "pctMax": 25,
       "url": "https://beneficios.brou.com.uy/ensenanza/toto",
       "tarjetas": "25% de descuento con tarjetas de crédito BROU Recompensa Mastercard Platinum y Black.",
-      "vigencia": "Hasta 25% de descuento en TOTO los lunes, martes y miércoles, y todos los días del 7 al 13 de diciem",
-      "desc": "Hasta 25% de descuento en TOTO los lunes, martes y miércoles, y todos los días del 7 al 13 de diciembre.",
+      "vigencia": "Hasta 25% de descuento en TOTO. Desde enero de 2027, todos los días.",
+      "desc": "Hasta 25% de descuento en TOTO. Desde enero de 2027, todos los días.",
       "categoria": "ensenanza",
       "red": "Mastercard",
       "niveles": [
@@ -399,8 +378,8 @@
       "pctMax": 25,
       "url": "https://beneficios.brou.com.uy/ensenanza/skechers",
       "tarjetas": "25% de descuento con tarjetas de crédito BROU Recompensa Mastercard Platinum y Black.",
-      "vigencia": "Hasta 25% de descuento en Skechers los lunes, martes y miércoles, y todos los días del 7 al 13 de di",
-      "desc": "Hasta 25% de descuento en Skechers los lunes, martes y miércoles, y todos los días del 7 al 13 de diciembre.",
+      "vigencia": "Hasta 25% de descuento en Skechers. Desde enero de 2027, todos los días.",
+      "desc": "Hasta 25% de descuento en Skechers. Desde enero de 2027, todos los días.",
       "categoria": "ensenanza",
       "red": "Mastercard",
       "niveles": [
@@ -600,18 +579,6 @@
       "cobranding": "Recompensa"
     },
     {
-      "nombre": "Tiendas Montevideo",
-      "pctMax": 20,
-      "url": "https://beneficios.brou.com.uy/ensenanza/tiendas-montevideo",
-      "tarjetas": "20% de descuento con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard.",
-      "vigencia": "Vigencia: 22/12/2026",
-      "desc": "Hasta 20% de descuento en accesorios de decoración y Navidad con tarjetas BROU.",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
-      "cobranding": "Recompensa"
-    },
-    {
       "nombre": "Barraca Malvín",
       "pctMax": 20,
       "url": "https://beneficios.brou.com.uy/hogar/BarracaMalvin_Hogar",
@@ -642,18 +609,6 @@
       "tarjetas": "En la Liga de Basketball de Soriano, abonando con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, y tarjetas de débito BROU VISA y BROU Recompensa Mastercard, aprovechá un 20% de descuento",
       "vigencia": "Vigencia: 14/03/2027",
       "desc": "Liga de Basketball de Soriano",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
-      "cobranding": "Recompensa"
-    },
-    {
-      "nombre": "Feria Ideas+",
-      "pctMax": 20,
-      "url": "https://beneficios.brou.com.uy/ensenanza/feria-ideas",
-      "tarjetas": "Del 1 al 24 de diciembre de 2026, disfrutá de Feria Ideas+ y aprovechá un 20% de descuento en tus compras abonando con tarjetas de crédito y débito BROU VISA y BROU Recompensa Mastercard, y tarjetas d",
-      "vigencia": "Vigencia: 24/12/2026",
-      "desc": "Del 1 al 24 de diciembre de 2026, disfrutá de Feria Ideas+ y aprovechá un 20% de descuento en tus compras abonando con tarjetas de crédito y débito BROU VISA y BROU Recompensa Mastercard, y tarjetas de crédito BROU PYME Mastercard y BROU Agro VISA.",
       "categoria": "ensenanza",
       "red": null,
       "niveles": [],
@@ -711,18 +666,6 @@
         "Clásica"
       ],
       "cobranding": null
-    },
-    {
-      "nombre": "IPlace",
-      "pctMax": 15,
-      "url": "https://beneficios.brou.com.uy/ensenanza/iplace",
-      "tarjetas": "Del 18 al 24 de diciembre de 2026, abonando con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, aprovechá estos beneficios en iPlace:",
-      "vigencia": "Vigencia: 24/12/2026",
-      "desc": "Del 18 al 24 de diciembre de 2026, abonando con tarjetas de crédito BROU VISA y BROU Recompensa Mastercard, aprovechá estos beneficios en iPlace:",
-      "categoria": "ensenanza",
-      "red": null,
-      "niveles": [],
-      "cobranding": "Recompensa"
     },
     {
       "nombre": "Beneficios Para Vos con BROU A MANO Comercios",
@@ -881,7 +824,7 @@
       "pctMax": 10,
       "url": "https://beneficios.brou.com.uy/ensenanza/viajofeliz",
       "tarjetas": "10% de descuento en paquetes seleccionados con tus tarjetas de crédito BROU Recompensa Mastercard y BROU VISA.",
-      "vigencia": "Vigencia: 31/12/2026",
+      "vigencia": "Vigencia: 31/03/2027",
       "desc": "Disfrutá de beneficios exclusivos en tus próximos viajes internacionales y paquetes seleccionados con ViajoFeliz.",
       "categoria": "ensenanza",
       "red": null,
@@ -1009,6 +952,18 @@
         "Infinite"
       ],
       "cobranding": "Recompensa"
+    },
+    {
+      "nombre": "Google Workspace",
+      "pctMax": 5,
+      "url": "https://beneficios.brou.com.uy/ensenanza/google-workspace",
+      "tarjetas": "Potenciá la productividad de tu empresa con las herramientas de comunicación, almacenamiento y trabajo colaborativo de Google Workspace. Obtené un 5% de descuento con tu tarjeta de crédito BROU PYME M",
+      "vigencia": "Vigencia: 31/12/2028",
+      "desc": "Potenciá la productividad de tu empresa con las herramientas de comunicación, almacenamiento y trabajo colaborativo de Google Workspace. Obtené un 5% de descuento con tu tarjeta de crédito BROU PYME Mastercard.",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
     },
     {
       "nombre": "Combustible en Estaciones ANCAP",
@@ -1252,6 +1207,68 @@
       "categoria": "ensenanza",
       "red": "Mastercard",
       "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Humand",
+      "pctMax": null,
+      "url": "https://beneficios.brou.com.uy/ensenanza/humand",
+      "tarjetas": null,
+      "vigencia": "Vigencia: 30/06/2027",
+      "desc": "Hasta 2 meses gratis en la plataforma de gestión de recursos humanos Humand.",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Ingeniox",
+      "pctMax": 50,
+      "url": "https://beneficios.brou.com.uy/ensenanza/ingeniox",
+      "tarjetas": null,
+      "vigencia": "Vigencia: 31/12/2030",
+      "desc": "Hasta 50% de descuento en soluciones de facturación electrónica.",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Tu Negocio Digital",
+      "pctMax": null,
+      "url": "https://beneficios.brou.com.uy/ensenanza/tu-negocio-digital",
+      "tarjetas": null,
+      "vigencia": null,
+      "desc": "Accedé a LinkedIn Premium y a herramientas para potenciar la presencia digital de tu empresa.",
+      "categoria": "ensenanza",
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Asesoría legal y jurídica",
+      "pctMax": null,
+      "url": "https://beneficios.brou.com.uy/ensenanza/asesoria-legal-y-juridica",
+      "tarjetas": "Contá con asesoramiento profesional para resolver consultas legales y jurídicas vinculadas a la actividad de tu empresa, a través de los servicios de asistencia de Mastercard.",
+      "vigencia": null,
+      "desc": "Asesoría legal y jurídica",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Asistencia y servicios de viaje",
+      "pctMax": null,
+      "url": "https://beneficios.brou.com.uy/ensenanza/asistencia-y-servicios-de-viaje",
+      "tarjetas": "Contá con el respaldo de tu tarjeta de crédito BROU PYME Mastercard Platinum durante tus viajes. Accedé a asistencia médica en el exterior y a coberturas ante cancelaciones, demoras y pérdida de vuelo",
+      "vigencia": null,
+      "desc": "Asistencia y servicios de viaje",
+      "categoria": "ensenanza",
+      "red": "Mastercard",
+      "niveles": [
+        "Platinum"
+      ],
       "cobranding": null
     },
     {
