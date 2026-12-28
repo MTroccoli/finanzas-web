@@ -1,7 +1,7 @@
 {
   "fuente": "itau.com.uy",
-  "actualizado": "2026-12-25T17:31:12.543Z",
-  "total": 20,
+  "actualizado": "2026-12-28T21:24:13.874Z",
+  "total": 21,
   "beneficios": [
     {
       "nombre": "Verano 2027",
@@ -11,6 +11,24 @@
       "vigencia": null,
       "tarjetas": null,
       "desc": "Verano 2027",
+      "exclusivo": false,
+      "red": null,
+      "niveles": [],
+      "cobranding": null
+    },
+    {
+      "nombre": "Magma",
+      "url": null,
+      "pctMax": 25,
+      "descuentos": [
+        {
+          "pct": 25,
+          "texto": "25%"
+        }
+      ],
+      "vigencia": null,
+      "tarjetas": null,
+      "desc": "25% y 15% menos en Magma",
       "exclusivo": false,
       "red": null,
       "niveles": [],
